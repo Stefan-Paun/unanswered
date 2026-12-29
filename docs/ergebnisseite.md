@@ -46,7 +46,7 @@ Die Suche geht über den Auszug, also die ersten 600 Zeichen der Frage, nicht ü
 | `Esc` | Hilfe schließen, sonst Suche leeren, sonst das Feld verlassen |
 | `?` | Hilfe |
 
-In Eingabefeldern wirken nur `Esc` und die Pfeile. In Zahlenfeldern und Auswahllisten bleiben auch die Pfeile beim
+In Eingabefeldern wirken nur `Esc` und die Pfeile; Ankreuzfelder zählen nicht dazu. In Zahlenfeldern und Auswahllisten bleiben auch die Pfeile beim
 Browser, weil man die Werte dort damit ändert.
 
 ## Sicherheit

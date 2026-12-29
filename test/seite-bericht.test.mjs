@@ -81,6 +81,25 @@ test('seitenDaten: kaputte Einträge, doppelte IDs, fehlende Felder', () => {
   assert.ok(emoji.isWellFormed?.() ?? !/[\ud800-\udbff](?![\udc00-\udfff])/.test(emoji), 'kein halbes Emoji am Schnitt');
 });
 
+test('seitenDaten: lange Leerzeichenfolgen kosten keine quadratische Zeit', () => {
+  const start = performance.now();
+  const [d] = seitenDaten([t({ text: 'a  \nb' + ' '.repeat(300_000) + 'x' })]);
+  assert.ok(performance.now() - start < 3000);
+  assert.ok(d.auszug.startsWith('a\nb'));
+});
+
+test('seitenDaten: IDs sind auch nach dem Säubern eindeutig, Unsichtbares ist weg', () => {
+  assert.equal(seitenDaten([{ id: 'a' }, { id: 'a\u200b' }, { id: '\u200b' }]).length, 1);
+  assert.equal(seitenDaten([{ id: 'a', titel: 'x\u061c\u00ad\u{e0041}y 😀' }])[0].titel, 'xy 😀');
+});
+
+test('Seite: Policy sperrt base und Formulare, Zahl wird angesagt, hell und dunkel', () => {
+  const h = seiteHtml([]);
+  assert.match(h, /base-uri 'none'; form-action 'none'/);
+  assert.match(h, /id="status"[^>]*aria-live="polite"/);
+  assert.match(h, /prefers-color-scheme:dark/);
+});
+
 test('alsAusdruck: Exporte als Objekt, import und Script-Enden verboten, CRLF wird LF', () => {
   assert.deepEqual({ ...vm.runInNewContext(alsAusdruck('export const a = 1;\r\nexport function b() { return a + 1; }\r\n')) }.b(), 2);
   assert.ok(!alsAusdruck('const x = 1;\r\n').includes('\r'));

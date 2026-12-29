@@ -33,6 +33,7 @@ function seite(treffer, hash = '') {
   const namen = { q: 'input', alter: 'input', min: 'input', code: 'input', sort: 'select', richtung: 'select', zurueck: 'button', weitere: 'button', hilfeknopf: 'button', liste: 'ol' };
   for (const id of ['daten', 'app', 'filter', 'quellen', 'sprachen', 'aufwand', 'hilfe', 'status', 'leer', ...Object.keys(namen)]) dok.ids[id] = new El(namen[id] || 'div', dok);
   dok.ids.alter.attr.type = dok.ids.min.attr.type = 'number';
+  dok.ids.code.attr.type = 'checkbox';
   dok.ids.hilfe.hidden = dok.ids.app.hidden = true;
   dok.ids.daten.textContent = JSON.stringify(treffer);
   const fenster = { hoerer: {}, addEventListener(n, f) { this.hoerer[n] = f; }, location: { get href() { return `file:///s.html${this.hash}`; }, hash } };
@@ -154,4 +155,51 @@ test('Ansicht: aufgeklappte Details überstehen das Filtern', () => {
   druecke('j'); druecke('o');
   tippe('q', 'fehler');
   assert.equal($.liste.kinder[0].alle('pre').length, 1);
+});
+
+test('Ansicht: Sortierung, Richtung, Mindestwert und „nur mit Code“ wirken', () => {
+  const { $, fenster, tippe } = seite([t(1, { gesamt: 90, alterTage: 1 }), t(2, { gesamt: 40, alterTage: 9, code: true })]);
+  const erster = () => $.liste.kinder[0].alle('h2')[0].textContent;
+  assert.equal(erster(), 'Fehler 1');
+  tippe('sort', 'alter', 'change');
+  assert.equal(erster(), 'Fehler 2');
+  tippe('richtung', 'auf', 'change');
+  assert.equal(erster(), 'Fehler 1');
+  tippe('min', '50');
+  assert.equal($.liste.kinder.length, 1);
+  tippe('min', '');
+  $.code.checked = true;
+  $.code.sende('change');
+  assert.deepEqual([$.liste.kinder.length, erster()], [1, 'Fehler 2']);
+  assert.equal(fenster.location.hash, '#code=1&sort=alter&richtung=auf');
+  assert.equal(seite([t(1)], '#code=1&min=7').$.code.checked, true);
+});
+
+test('Ansicht: Tasten je nach Feld, gehaltene Tasten, Umschalt+Pfeil', () => {
+  const { $, dok, druecke, auswahl } = seite([t(1), t(2)]);
+  for (const id of ['alter', 'min', 'sort', 'richtung']) {
+    dok.aktiv = $[id];
+    assert.equal(druecke('ArrowDown'), false, `${id} braucht die Pfeile selbst`);
+  }
+  dok.aktiv = $.code;
+  assert.equal(druecke('j'), true, 'im Ankreuzfeld wird nichts getippt');
+  assert.equal(auswahl(), 0);
+  druecke('Enter', { repeat: true });
+  assert.equal($.liste.kinder[0].alle('a')[0].geklickt, undefined, 'gehaltenes Enter öffnet nicht immer wieder');
+  dok.aktiv = $.liste.kinder[0].alle('a')[0];
+  assert.equal(druecke('Enter'), false, 'Enter auf einem Link gehört dem Browser');
+  dok.aktiv = $.q;
+  assert.equal(druecke('ArrowUp', { shiftKey: true }), false, 'Text markieren bleibt möglich');
+  assert.equal(druecke('ArrowDown', { isComposing: true }), false);
+  $.hilfeknopf.click();
+  assert.deepEqual([$.hilfe.hidden, $.hilfeknopf.attr['aria-expanded']], [false, 'true']);
+});
+
+test('Ansicht: Zurücksetzen räumt auch Unlesbares aus Zahlenfeldern', () => {
+  const { $ } = seite([t(1)]);
+  let geschrieben = 0;
+  Object.defineProperty($.alter, 'value', { get: () => '', set: () => { geschrieben++; } });
+  $.alter.validity = { badInput: true };
+  $.zurueck.click();
+  assert.equal(geschrieben, 1);
 });
