@@ -21,6 +21,7 @@ import { toMarkdown } from '../lib/report/markdown.mjs';
 import { schreibeDossier, dossierText } from '../lib/dossier.mjs';
 import { baueDigest, merke, hebeMerklisteAn, leereMerkliste } from '../lib/digest.mjs';
 import { digestText, digestMarkdown, digestHtml } from '../lib/report/digest.mjs';
+import { seiteHtml } from '../lib/report/seite.mjs';
 
 const HILFE = `ungeloest – findet offene Fehler und Fragen, auf die noch niemand geantwortet hat
 
@@ -29,6 +30,7 @@ Befehle:
   show <id>            einen Treffer aus dem letzten Scan anzeigen
   dossier <id>         Steckbrief dossiers/<id>.md schreiben (Problem, Links, Checkliste; --force überschreibt)
   list                 alle Treffer des letzten Scans auflisten
+  seite <pfad>         alle Treffer des letzten Scans als eine HTML-Datei zum Suchen, Filtern und Sortieren; fragt das Netz nicht ab
   verlauf [--json]     Veränderungen seit dem vorletzten Scan aus dem Speicher (neu, wird wichtiger, gelöst); schreibt nichts
   digest               die drei lohnendsten Funde des letzten gespeicherten Scans, je mit Begründung und Aufwand; fragt das Netz nicht ab
 
@@ -83,10 +85,11 @@ function parseArgs(argv) {
   }
   if (hilfe) return { ...o, befehl: 'help' };
   if (rest.length) {
-    if (!['scan', 'show', 'dossier', 'list', 'verlauf', 'digest'].includes(rest[0])) throw new Error(`Unbekannter Befehl ${rest[0]}`);
+    if (!['scan', 'show', 'dossier', 'list', 'verlauf', 'digest', 'seite'].includes(rest[0])) throw new Error(`Unbekannter Befehl ${rest[0]}`);
     if (rest.length > 2) throw new Error(`Zu viele Argumente: ${rest.slice(2).join(' ')}`);
     o.befehl = rest[0];
     o.id = rest[1] || null;
+    if (o.befehl === 'seite' && !o.id) throw new Error('seite braucht einen Pfad, z. B. `ungeloest seite treffer.html`');
   }
   if (o.quellen && !o.quellen.length) throw new Error(`--quellen braucht mindestens eine Quelle (${Object.keys(QUELLEN).join(', ')})`);
   const kuerzel = Object.keys(QUELLEN); // eine Liste für alle Quellen: neue Kürzel müssen hier nie nachgetragen werden
@@ -280,6 +283,12 @@ async function main() {
   const daten = await letzter();
   if (o.befehl === 'list') {
     console.log(toConsole(daten.treffer, { ...daten.meta, neu: daten.treffer.length }));
+    return 0;
+  }
+  if (o.befehl === 'seite') {
+    if (!Array.isArray(daten?.treffer)) throw new Error('Letzter Scan ist nicht lesbar (keine Trefferliste) – mit `ungeloest scan` neu anlegen.');
+    await writeFile(o.id, seiteHtml(daten.treffer, { cfg, scanZeit: scanZeitAus(daten.meta) }));
+    console.log(`Seite: ${path.resolve(o.id)}`);
     return 0;
   }
   const t = finde(daten, o.id);
