@@ -128,6 +128,12 @@ test('SO: Titel, Text und Tags werden gekürzt', () => {
   assert.equal(t.tags.length, MAX_LABELS);
 });
 
+test('SO: ein beim Kürzen angeschnittener Codeblock bleibt als Code erkannt', () => {
+  const [t] = parseFragen({ items: [frage({ body: `<p>x</p><pre><code>${'&lt;a&gt;1&lt;/a&gt;\n'.repeat(2800)}</code></pre>` })] });
+  assert.equal(t.codeVorhanden, true);
+  assert.equal(t.text.length, MAX_TEXT);
+});
+
 // ---- Discourse
 test('DC: 502 und danach 200 ergibt Treffer; bleibender Fehler kostet nur dieses Forum', async () => {
   const a = await lauf(sucheDiscourse, dcCfg(FORUM), (u, n) => (n === 1 ? fehl(502) : ok({ topics: [thema()] })));
@@ -215,4 +221,11 @@ test('Markdown verlinkt nur https, alles andere erscheint als Text', () => {
   for (const u of ['', null, undefined]) assert.ok(zeile(u).includes('| Titel `x:1` |'));
   assert.equal(zeile('x`|\n| a').split('|').length, zeile('x').split('|').length, 'eine fremde Adresse sprengt die Tabelle nicht');
   assert.ok(zeile('', 'siehe http://b.example und www.c.example').includes('http\\://b.example und www\\.c.example'));
+});
+
+test('Markdown: Fremdtext in Fehlermeldungen wird kein Link und keine Überschrift, | und \\ brechen den Link nicht', () => {
+  const m = toMarkdown([{ id: 'x:1', quelle: 'github', titel: 'T', url: 'https://a.example/1|x\\', gesamt: 1, loesbarkeit: 1, wirkung: 1 }],
+    { fehler: ['HTTP 404: [k](http://b.example) ![](https://b.example/p.png)\n\n# Kopf _www.b.example'] });
+  assert.ok(!m.includes('](http'.concat('://b')) && !/https?:\/\/b\.example/.test(m) && !/^# Kopf/m.test(m) && !m.includes('www.b'), m);
+  assert.ok(m.includes('[T](https://a.example/1%7Cx%5C)'), m);
 });

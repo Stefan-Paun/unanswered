@@ -34,6 +34,12 @@ const FEHLER = {
     'typeerror: x is undefined',
     'Der Server stürzt ab',
     'raise an exception',
+    'grpc._channel._InactiveRpcError',
+    'It fails with an exception',
+    'this leads to an exception',
+    'Getting exception when calling foo()',
+    'Exception while reading the file',
+    'exception on startup',
   ],
   nein: [
     'exceptionally slow',
@@ -54,6 +60,8 @@ const FEHLER = {
     'log.Error is the wrong level here',
     'errors are handled',
     'Terrorists win',
+    'no exception on Windows for this rule',
+    'made an exception at work',
     'Wie sortiere ich eine Liste?',
     '',
   ],
@@ -70,6 +78,8 @@ const CODE = {
     zeilen(Z, 'gekürzter Text ohne Ende …'),
     zeilen('````md', Z, '````'),
     zeilen(`${Z}`, `foo();${Z}`),
+    `Bitte ${Z}npm run build${Z} ausführen`,
+    zeilen(`<!-- Logs in ${Z} setzen -->`, `${Z}shell`, 'make', Z),
     `Aufruf ${Z}foo(1)${Z} geht nicht`,
     zeilen('Beispiel:', '', '    a = 1', '    b = 2'),
     zeilen('Beispiel:', '\ta = 1', '\tb = 2'),
@@ -101,6 +111,9 @@ const CODE = {
     zeilen('### Log', `${Z}shell`, '', Z, '### Umgebung', '_No response_', `${Z}text`, '', Z),
     `leer: ${Z}shell${Z}`,
     `leer: ${Z} ${Z}`,
+    zeilen(`<!-- Logs bitte in ${Z} setzen -->`, 'Es ist langsam.'),
+    zeilen(`<!-- Logs bitte in ${Z} setzen -->`, `${Z}shell`, '', Z, 'Es ist langsam.'),
+    zeilen('1. Log:', `    ${Z}shell`, `    ${Z}`),
     zeilen('- a', '    - b', '    - c'),
     zeilen('1. a', '    1. b', '    2. c'),
     zeilen('* a', '\t* b', '\t+ c'),
@@ -135,7 +148,7 @@ test('normalize gibt dieselben Funktionen weiter', () => {
 
 test('200 000 Zeichen ungünstiger Text: jeweils unter einer Sekunde', () => {
   const stuecke = ['a', 'A', ' ', '\n', '\t', '`', '~', '>', '<', ':1', '1', '"', '.', '- ', 'at ', 'at (', 'at a (', 'at a (:1', 'at new ', 'at async ', 'at a.', 'at /', 'at /:1:1', '\nat /:1',
-    '\nat a.rs:', '\n--> a.rs:', 'File "', 'File "a', '<pre', '<pre>', '<pre></pre>', '<pre>a</pre>', '``` ', '```\n', '```a```', '```\n```\n', '~~~\n', '\n    ', '\n    - ', '\n\t1.', '> > ', 'panicked at ', 'panicked at .rs',
+    '\nat a.rs:', '\n--> a.rs:', 'File "', 'File "a', '<pre', '<pre>', '<pre></pre>', '<pre>a</pre>', '``` ', '```\n', '```a```', '```\n```\n', 'x ```\n', 'x ```\na\n', 'fails with ', '__', '~~~\n', '\n    ', '\n    - ', '\n\t1.', '> > ', 'panicked at ', 'panicked at .rs',
     'Error', 'AError', 'AErrorx ', 'Exception', 'exception ', 'exception is ', 'throws ', 'throws an ', 'get an ', 'java.lang.', 'goroutine 1 ', 'TS1', 'npm ', '[as ', 'at a [as ', '\u200b'];
   const texte = stuecke.map((s) => s.repeat(Math.ceil(200_000 / s.length)));
   texte.push('at a (' + ':1'.repeat(100_000), 'throws' + ' '.repeat(200_000), '```\n' + ' '.repeat(200_000), Array.from({ length: 620 }, (_, i) => '`'.repeat(i + 3) + ' ').join(''));
