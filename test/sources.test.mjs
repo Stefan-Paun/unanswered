@@ -8,6 +8,7 @@ import { sammle, QUELLEN } from '../lib/sources/index.mjs';
 import { ohneQuery } from '../lib/http.mjs';
 
 const fixture = async (n) => JSON.parse(await readFile(new URL(`./fixtures/${n}`, import.meta.url), 'utf8'));
+const ohneWarten = async () => {}; // Attrappe: Wiederholungen warten im Test nicht wirklich
 const antwort = (daten, status = 200) => ({ ok: status < 400, status, headers: new Map(), text: async () => JSON.stringify(daten) });
 
 test('GitHub: Suchanfrage, Repo-Name, Issues und Repo-Infos', async () => {
@@ -90,7 +91,7 @@ test('Discourse: Themen ohne Antwort, URL-Aufbau, Forum-Fehler bricht andere nic
   const fetchImpl = async (url) => (url.includes('kaputt') ? antwort({ e: 1 }, 500) : antwort(daten));
   const cfg = { discourse: { foren: [{ host: 'kaputt.example', gewicht: 1 }, forum] } };
   const logs = [];
-  const alle = await sucheDiscourse(cfg, { fetchImpl, log: (s) => logs.push(s) });
+  const alle = await sucheDiscourse(cfg, { fetchImpl, schlaf: ohneWarten, log: (s) => logs.push(s) });
   assert.equal(alle.length, liste.length);
   assert.ok(logs.some((s) => /kaputt.example: Fehler/.test(s)));
 });
@@ -109,7 +110,7 @@ test('sammle: Quelle, die nur Fehler liefert, gilt als ausgefallen', async () =>
     return original(cfg, { ...o, fetchImpl: kaputt });
   };
   try {
-    const { treffer, fehler, ausgefallen } = await sammle({ discourse: { foren: [{ host: 'a.example' }, { host: 'b.example' }] } }, { quellen: ['dc'] });
+    const { treffer, fehler, ausgefallen } = await sammle({ discourse: { foren: [{ host: 'a.example' }, { host: 'b.example' }] } }, { quellen: ['dc'], schlaf: ohneWarten });
     assert.deepEqual(treffer, []);
     assert.equal(fehler.length, 2);
     assert.deepEqual(ausgefallen, ['discourse']);
@@ -123,7 +124,7 @@ test('Stack-Apps-Key steht nie in Fehlermeldungen oder Logs', async () => {
   const logs = [];
   const fehler = [];
   const fetchImpl = async () => ({ ok: false, status: 500, headers: new Map(), text: async () => 'boom' });
-  await sucheStackoverflow({ stackoverflow: { tags: ['a'] }, alterTage: { max: 60 } }, { fetchImpl, key: 'GEHEIMKEY123', log: (s) => logs.push(s), fehler });
+  await sucheStackoverflow({ stackoverflow: { tags: ['a'] }, alterTage: { max: 60 } }, { fetchImpl, schlaf: ohneWarten, key: 'GEHEIMKEY123', log: (s) => logs.push(s), fehler });
   assert.ok(![...logs, ...fehler].some((s) => s.includes('GEHEIMKEY123')));
   assert.equal(fehler.length, 1);
 });
