@@ -4,7 +4,7 @@
   "description": "Findet offene Fehler und Fragen ohne Antwort auf GitHub, Stack Overflow und in Foren und bewertet sie nach Lösbarkeit und Wirkung.",
   "type": "module",
   "bin": { "ungeloest": "bin/ungeloest.mjs" },
-  "scripts": { "test": "node --test test/*.test.mjs", "scan": "node bin/ungeloest.mjs scan" },
+  "scripts": { "test": "node --test test/*.test.mjs", "scan": "node bin/ungeloest.mjs scan", "messen": "node tools/messen.mjs" },
   "engines": { "node": ">=20" },
   "license": "MIT",
   "private": false
