@@ -1,0 +1,1244 @@
+[
+  {
+    "id": "gh:beispiel-gh/projekt-1#1",
+    "quelle": "github",
+    "stufe": 0,
+    "grund": "Ankündigung ohne Problem; der Codeblock ist nur der Installationsbefehl.",
+    "schwierig": "Codeblock ohne Bezug zu einem Fehler",
+    "titel": "Version 4.0 is out",
+    "url": "https://code.example.com/beispiel-gh/projekt-1/issues/1",
+    "ort": "beispiel-gh/projekt-1",
+    "erstellt": "2026-11-26T00:00:00.000Z",
+    "sprache": "javascript",
+    "labels": [],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "reaktionen": 0
+    },
+    "text": "We are happy to share that version 4.0 is available. Install it with:\n\n```sh\nnpm install streifen@4\n```\n\nThanks to everyone who tested the beta. The full list of changes is in the changelog."
+  },
+  {
+    "id": "gh:beispiel-gh/projekt-2#2",
+    "quelle": "github",
+    "stufe": 0,
+    "grund": "Leere Vorlage: Niemand hat etwas eingetragen.",
+    "schwierig": "leere Issue-Vorlage",
+    "titel": "[Bug]: ",
+    "url": "https://code.example.com/beispiel-gh/projekt-2/issues/2",
+    "ort": "beispiel-gh/projekt-2",
+    "erstellt": "2026-11-19T00:00:00.000Z",
+    "sprache": "python",
+    "labels": [
+      "bug"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "reaktionen": 0
+    },
+    "text": "<!-- Thanks for filing an issue! Please paste the full error message, for example: TypeError: ... -->\n\n### Describe the bug\n\n_No response_\n\n### Steps to reproduce\n\n1.\n2.\n3.\n\n### Expected behavior\n\n_No response_\n\n### Logs\n\n```shell\n\n```\n\n### Environment\n\n_No response_"
+  },
+  {
+    "id": "gh:beispiel-gh/projekt-3#3",
+    "quelle": "github",
+    "stufe": 0,
+    "grund": "Es fehlt jede Angabe, was schiefgeht.",
+    "titel": "does not work",
+    "url": "https://code.example.com/beispiel-gh/projekt-3/issues/3",
+    "ort": "beispiel-gh/projekt-3",
+    "erstellt": "2026-11-30T00:00:00.000Z",
+    "sprache": "javascript",
+    "labels": [
+      "bug",
+      "needs info"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "reaktionen": 0
+    },
+    "text": "Tried everything. Still broken. Please fix asap!!"
+  },
+  {
+    "id": "gh:beispiel-gh/projekt-4#4",
+    "quelle": "github",
+    "stufe": 0,
+    "grund": "Aufruf zur Mitarbeit, kein Problem zu lösen.",
+    "titel": "Maintainers wanted",
+    "url": "https://code.example.com/beispiel-gh/projekt-4/issues/4",
+    "ort": "beispiel-gh/projekt-4",
+    "erstellt": "2026-11-01T00:00:00.000Z",
+    "sprache": "typescript",
+    "labels": [],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "reaktionen": 0
+    },
+    "text": "The two of us no longer have enough time for this project. If you would like to help with triage or releases, leave a comment and tell us a bit about yourself. We will pick new maintainers at the end of the month."
+  },
+  {
+    "id": "so:1",
+    "quelle": "stackoverflow",
+    "stufe": 0,
+    "grund": "Ein Fehler wird erwähnt, aber weder Meldung noch Code noch Situation genannt.",
+    "schwierig": "Wort „error“ ohne jede Angabe",
+    "titel": "Error in my project please help",
+    "url": "https://fragen.example.com/questions/1",
+    "ort": "fragen.example.com",
+    "erstellt": "2026-09-22T00:00:00.000Z",
+    "sprache": "javascript",
+    "tags": [
+      "javascript"
+    ],
+    "wirkungRoh": {
+      "aufrufe": 31,
+      "punkte": -3
+    },
+    "text": "I have a big project for my course and there is an error. I do not know where it comes from. The teacher said it should work. Can someone help me fix it? I need it until Friday."
+  },
+  {
+    "id": "so:2",
+    "quelle": "stackoverflow",
+    "stufe": 0,
+    "grund": "Kaufberatung ohne Problem.",
+    "titel": "Which book should I buy to learn programming?",
+    "url": "https://fragen.example.com/questions/2",
+    "ort": "fragen.example.com",
+    "erstellt": "2026-11-23T00:00:00.000Z",
+    "sprache": "python",
+    "tags": [
+      "python"
+    ],
+    "wirkungRoh": {
+      "aufrufe": 54,
+      "punkte": -2
+    },
+    "text": "I am new and would like to start with a good book. My friends recommend different ones. Which one is the best and why?"
+  },
+  {
+    "id": "dc:forum.example.org/1",
+    "quelle": "discourse",
+    "stufe": 0,
+    "grund": "Nur die Betreiber können das Konto freischalten.",
+    "titel": "My account is locked since yesterday",
+    "url": "https://forum.example.org/t/thema/1",
+    "ort": "forum.example.org",
+    "erstellt": "2026-10-17T00:00:00.000Z",
+    "sprache": "python",
+    "tags": [],
+    "wirkungRoh": {
+      "gewicht": 50,
+      "aufrufe": 40
+    },
+    "text": "Hello, I cannot sign in to the package index any more. The page says my account is locked and I should contact support. I wrote to them but got no reply. Can anybody here unlock it?"
+  },
+  {
+    "id": "dc:forum.example.org/2",
+    "quelle": "discourse",
+    "stufe": 0,
+    "grund": "Umfrage, kein Problem.",
+    "titel": "Meetup in spring – who would come?",
+    "url": "https://forum.example.org/t/thema/2",
+    "ort": "forum.example.org",
+    "erstellt": "2026-11-11T00:00:00.000Z",
+    "sprache": "rust",
+    "tags": [],
+    "wirkungRoh": {
+      "gewicht": 50,
+      "aufrufe": 40
+    },
+    "text": "We are thinking about a small meetup with three or four talks. Please vote for a month below and tell us if you would like to give a talk."
+  },
+  {
+    "id": "dc:forum.example.org/3",
+    "quelle": "discourse",
+    "stufe": 0,
+    "grund": "Dank, kein Problem.",
+    "titel": "Thank you all",
+    "url": "https://forum.example.org/t/thema/3",
+    "ort": "forum.example.org",
+    "erstellt": "2026-11-28T00:00:00.000Z",
+    "sprache": "javascript",
+    "tags": [],
+    "wirkungRoh": {
+      "gewicht": 50,
+      "aufrufe": 40
+    },
+    "text": "Just wanted to say thanks, this forum helped me a lot during the last year."
+  },
+  {
+    "id": "gd:beispiel-gd/projekt-1#1",
+    "quelle": "github-discussions",
+    "stufe": 0,
+    "grund": "Ankündigung; „error“ und „crashes“ beschreiben Pläne, kein gemeldetes Problem.",
+    "schwierig": "Ankündigung mit Fehlerwörtern",
+    "titel": "Roadmap for next year",
+    "url": "https://code.example.com/beispiel-gd/projekt-1/discussions/1",
+    "ort": "beispiel-gd/projekt-1",
+    "erstellt": "2026-09-02T00:00:00.000Z",
+    "sprache": "typescript",
+    "labels": [
+      "announcements"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "reaktionen": 0,
+      "stimmen": 1
+    },
+    "text": "Here is what we plan for the coming year:\n\n- faster start\n- better error messages: instead of a bare `Error: failed` you will see the file and the line\n- fewer crashes in watch mode\n- a new documentation site\n\nNothing here is final. We will update this post every quarter."
+  },
+  {
+    "id": "gd:beispiel-gd/projekt-2#2",
+    "quelle": "github-discussions",
+    "stufe": 0,
+    "grund": "Aufruf zum Zeigen eigener Arbeiten; der Code läuft und hat kein Problem.",
+    "schwierig": "Codeblock ohne Bezug zu einem Fehler",
+    "titel": "Show us what you built",
+    "url": "https://code.example.com/beispiel-gd/projekt-2/discussions/2",
+    "ort": "beispiel-gd/projekt-2",
+    "erstellt": "2026-10-07T00:00:00.000Z",
+    "sprache": "javascript",
+    "labels": [],
+    "wirkungRoh": {
+      "sterne": 100,
+      "reaktionen": 0,
+      "stimmen": 1
+    },
+    "text": "Post a link or a screenshot of the things you built. We will feature some of them in the newsletter. Here is mine, a small timer:\n\n```js\nconst timer = createTimer({ minutes: 25 });\ntimer.on('done', () => ring());\ntimer.start();\n```"
+  },
+  {
+    "id": "gd:beispiel-gd/projekt-3#3",
+    "quelle": "github-discussions",
+    "stufe": 0,
+    "grund": "Nur die Betreuenden können das beantworten.",
+    "titel": "Is this project still alive?",
+    "url": "https://code.example.com/beispiel-gd/projekt-3/discussions/3",
+    "ort": "beispiel-gd/projekt-3",
+    "erstellt": "2026-11-26T00:00:00.000Z",
+    "sprache": null,
+    "labels": [],
+    "wirkungRoh": {
+      "sterne": 100,
+      "reaktionen": 0,
+      "stimmen": 1
+    },
+    "text": "The last release was a while ago. Is somebody still working on it? I would like to know before I use it at work."
+  },
+  {
+    "id": "gl:beispiel-gl/projekt-1#1",
+    "quelle": "gitlab",
+    "stufe": 0,
+    "grund": "Nur ein Admin kann den Server neu starten.",
+    "titel": "Runner is down again",
+    "url": "https://gitlab.example.net/beispiel-gl/projekt-1/-/issues/1",
+    "ort": "beispiel-gl/projekt-1",
+    "erstellt": "2026-11-19T00:00:00.000Z",
+    "sprache": "python",
+    "labels": [],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "stimmen": 0
+    },
+    "text": "The shared runner of this group has not picked up jobs since this morning. All pipelines are stuck in \"pending\". Could an admin restart the machine?"
+  },
+  {
+    "id": "gl:beispiel-gl/projekt-2#2",
+    "quelle": "gitlab",
+    "stufe": 0,
+    "grund": "Es fehlt jede Angabe.",
+    "titel": "Problem",
+    "url": "https://gitlab.example.net/beispiel-gl/projekt-2/-/issues/2",
+    "ort": "beispiel-gl/projekt-2",
+    "erstellt": "2026-11-30T00:00:00.000Z",
+    "sprache": null,
+    "labels": [
+      "needs info"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "stimmen": 0
+    },
+    "text": "see title"
+  },
+  {
+    "id": "gl:beispiel-gl/projekt-3#3",
+    "quelle": "gitlab",
+    "stufe": 0,
+    "grund": "Eine Freischaltung kann nur das Team selbst vornehmen; die Fehlerseite ist die normale Folge.",
+    "schwierig": "anderssprachiger Text mit Fehlerwort",
+    "titel": "Ich brauche Zugriff auf das Projekt",
+    "url": "https://gitlab.example.net/beispiel-gl/projekt-3/-/issues/3",
+    "ort": "beispiel-gl/projekt-3",
+    "erstellt": "2026-11-01T00:00:00.000Z",
+    "sprache": "go",
+    "labels": [],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "stimmen": 0
+    },
+    "text": "Hallo, ich soll ab nächster Woche mitarbeiten und sehe das Repository nicht. Beim Öffnen kommt eine Seite mit „Fehler 404“. Bitte fügt mich als Entwickler hinzu. Danke!"
+  },
+  {
+    "id": "gl:beispiel-gl/projekt-4#4",
+    "quelle": "gitlab",
+    "stufe": 0,
+    "grund": "Interne Checkliste, kein Problem von außen.",
+    "titel": "Release checklist 2.8",
+    "url": "https://gitlab.example.net/beispiel-gl/projekt-4/-/issues/4",
+    "ort": "beispiel-gl/projekt-4",
+    "erstellt": "2026-09-22T00:00:00.000Z",
+    "sprache": "javascript",
+    "labels": [],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "stimmen": 0
+    },
+    "text": "- [x] update changelog\n- [x] bump version\n- [ ] tag release\n- [ ] publish package\n- [ ] post in the chat\n\nOnly for the release team, please do not comment."
+  },
+  {
+    "id": "gh:beispiel-gh/projekt-5#5",
+    "quelle": "github",
+    "stufe": 1,
+    "grund": "Wunsch klar, Gestaltung offen.",
+    "titel": "Please support a dark theme",
+    "url": "https://code.example.com/beispiel-gh/projekt-5/issues/5",
+    "ort": "beispiel-gh/projekt-5",
+    "erstellt": "2026-11-23T00:00:00.000Z",
+    "sprache": "javascript",
+    "labels": [
+      "enhancement"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "reaktionen": 0
+    },
+    "text": "It would be great if the dashboard had a dark theme. I use it in the evening and the white background hurts my eyes. Many other tools have this already."
+  },
+  {
+    "id": "gh:beispiel-gh/projekt-6#6",
+    "quelle": "github",
+    "stufe": 1,
+    "grund": "Langer Wunsch mit offener Gestaltung; „error“ kommt oft vor, aber kein konkreter Fehler.",
+    "schwierig": "langes Feature-Gesuch mit dem Wort „error“",
+    "titel": "Rethink how errors are reported to plugins",
+    "url": "https://code.example.com/beispiel-gh/projekt-6/issues/6",
+    "ort": "beispiel-gh/projekt-6",
+    "erstellt": "2026-10-17T00:00:00.000Z",
+    "sprache": "typescript",
+    "labels": [
+      "enhancement"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "reaktionen": 0
+    },
+    "text": "Currently every plugin has to deal with errors on its own. Some plugins swallow an error, others print the error twice, and some stop the whole build when an error happens in a file that nobody imports.\n\nI think there should be one place where an error is collected, given a severity and then shown to the user. A plugin would hand over the error and the core would decide what to do. That would also make it possible to group errors by file, to hide an error that was already shown, and to count errors at the end.\n\nThere are open questions. Should a plugin be able to mark an error as harmless? What happens when an error occurs while another error is being handled? Do we need error codes? Should warnings use the same path as errors? How do we keep old plugins working that throw an error on purpose to stop the build?\n\nOther build tools solved this in different ways. Some have a central logger, some collect diagnostics and print them at the end, and some leave it to the plugins like we do now. I do not have a strong opinion which one is best, but the current situation confuses new users, who often ask in the chat what an error means and whether they have to care about it.\n\nI would be happy to discuss this and to help with the documentation once there is a direction."
+  },
+  {
+    "id": "gh:beispiel-gh/projekt-7#7",
+    "quelle": "github",
+    "stufe": 1,
+    "grund": "Symptom ohne Version, Dateigröße oder Beispiel.",
+    "titel": "Very slow since some time",
+    "url": "https://code.example.com/beispiel-gh/projekt-7/issues/7",
+    "ort": "beispiel-gh/projekt-7",
+    "erstellt": "2026-11-11T00:00:00.000Z",
+    "sprache": "python",
+    "labels": [
+      "bug"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "reaktionen": 0
+    },
+    "text": "The import of my files got slower and slower. In the beginning it took a few seconds, now I can go and make coffee. I did not change anything. My computer is quite new. Is this a known problem?"
+  },
+  {
+    "id": "gh:beispiel-gh/projekt-8#8",
+    "quelle": "github",
+    "stufe": 1,
+    "grund": "Absturz ohne Meldung und ohne Bedingung.",
+    "titel": "App crashes sometimes",
+    "url": "https://code.example.com/beispiel-gh/projekt-8/issues/8",
+    "ort": "beispiel-gh/projekt-8",
+    "erstellt": "2026-11-28T00:00:00.000Z",
+    "sprache": "javascript",
+    "labels": [
+      "bug"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "reaktionen": 0
+    },
+    "text": "From time to time the app just closes. There is no message. It happens maybe once a day, sometimes when I switch tabs, sometimes when I do nothing at all. Restarting helps."
+  },
+  {
+    "id": "gh:beispiel-gh/projekt-9#9",
+    "quelle": "github",
+    "stufe": 1,
+    "grund": "Vorlage nur dem Namen nach ausgefüllt: keine Dauer, kein Log, kein System.",
+    "schwierig": "halb ausgefüllte Issue-Vorlage",
+    "titel": "[Bug]: Sync stops",
+    "url": "https://code.example.com/beispiel-gh/projekt-9/issues/9",
+    "ort": "beispiel-gh/projekt-9",
+    "erstellt": "2026-09-02T00:00:00.000Z",
+    "sprache": "go",
+    "labels": [
+      "bug"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "reaktionen": 0
+    },
+    "text": "### Describe the bug\n\nSync stops after a while.\n\n### Steps to reproduce\n\n1. Start sync\n2. Wait\n\n### Expected behavior\n\nSync should not stop.\n\n### Logs\n\n_No response_\n\n### Environment\n\n- [ ] Linux\n- [ ] macOS\n- [ ] Windows"
+  },
+  {
+    "id": "so:3",
+    "quelle": "stackoverflow",
+    "stufe": 1,
+    "grund": "Thema erkennbar, aber eine Geschmacksfrage ohne prüfbares Ziel; der Code zeigt keinen Fehler.",
+    "schwierig": "Codeblock ohne Bezug zu einem Fehler",
+    "titel": "How can I make my website look more modern?",
+    "url": "https://fragen.example.com/questions/3",
+    "ort": "fragen.example.com",
+    "erstellt": "2026-10-07T00:00:00.000Z",
+    "sprache": "javascript",
+    "tags": [
+      "javascript",
+      "css"
+    ],
+    "wirkungRoh": {
+      "aufrufe": 88,
+      "punkte": -1
+    },
+    "text": "My website works but looks like it is from the nineties. This is my start page:\n\n```html\n<body>\n  <h1>Welcome</h1>\n  <p>Hello and welcome to my page.</p>\n</body>\n```\n\nWhat should I change so that it looks modern?"
+  },
+  {
+    "id": "so:4",
+    "quelle": "stackoverflow",
+    "stufe": 1,
+    "grund": "Symptom genannt, aber weder Code noch Dateigröße.",
+    "titel": "My script uses too much memory",
+    "url": "https://fragen.example.com/questions/4",
+    "ort": "fragen.example.com",
+    "erstellt": "2026-11-26T00:00:00.000Z",
+    "sprache": "python",
+    "tags": [
+      "python"
+    ],
+    "wirkungRoh": {
+      "aufrufe": 41,
+      "punkte": 0
+    },
+    "text": "I read many files and after some time the computer gets slow and the memory is full. How can I reduce the memory usage of my script? I already tried to delete variables."
+  },
+  {
+    "id": "so:5",
+    "quelle": "stackoverflow",
+    "stufe": 1,
+    "grund": "Offene Meinungsfrage ohne konkrete Situation.",
+    "titel": "Best way to structure a large application",
+    "url": "https://fragen.example.com/questions/5",
+    "ort": "fragen.example.com",
+    "erstellt": "2026-11-19T00:00:00.000Z",
+    "sprache": "java",
+    "tags": [
+      "java"
+    ],
+    "wirkungRoh": {
+      "aufrufe": 140,
+      "punkte": 1
+    },
+    "text": "We are five people and our application grows. Currently all classes are in a few packages and nobody finds anything. Some of us want to split by layer, others by feature. What is the best way to do this in a large application?"
+  },
+  {
+    "id": "so:6",
+    "quelle": "stackoverflow",
+    "stufe": 1,
+    "grund": "Symptom mit grober Zeitangabe, aber ohne Meldung, Code oder Umgebung.",
+    "titel": "Server stops answering at night",
+    "url": "https://fragen.example.com/questions/6",
+    "ort": "fragen.example.com",
+    "erstellt": "2026-11-30T00:00:00.000Z",
+    "sprache": "javascript",
+    "tags": [
+      "node.js"
+    ],
+    "wirkungRoh": {
+      "aufrufe": 63,
+      "punkte": 0
+    },
+    "text": "My small server runs fine during the day. In the morning it often does not answer any more and I have to restart it. The log is empty. Memory looks normal to me. Where should I start looking?"
+  },
+  {
+    "id": "dc:forum.example.org/4",
+    "quelle": "discourse",
+    "stufe": 1,
+    "grund": "Richtung erkennbar, aber keine Angaben, was beim Import dauert.",
+    "titel": "Unsure how to split my package",
+    "url": "https://forum.example.org/t/thema/4",
+    "ort": "forum.example.org",
+    "erstellt": "2026-11-01T00:00:00.000Z",
+    "sprache": "python",
+    "tags": [],
+    "wirkungRoh": {
+      "gewicht": 50,
+      "aufrufe": 40
+    },
+    "text": "My package has grown to twenty modules and importing it takes long. Should I split it into several packages or load parts later? I would like to hear how others do it."
+  },
+  {
+    "id": "dc:forum.example.org/5",
+    "quelle": "discourse",
+    "stufe": 1,
+    "grund": "Schwierigkeit erkennbar, aber keine Compilermeldung und kein Code.",
+    "titel": "Struggling with lifetimes in a parser",
+    "url": "https://forum.example.org/t/thema/5",
+    "ort": "forum.example.org",
+    "erstellt": "2026-09-22T00:00:00.000Z",
+    "sprache": "rust",
+    "tags": [],
+    "wirkungRoh": {
+      "gewicht": 50,
+      "aufrufe": 40
+    },
+    "text": "I am writing a small parser and the compiler complains about lifetimes all the time. I add annotations until it is happy but I do not understand why. When I restructure the code, everything starts again. Is there a rule of thumb?"
+  },
+  {
+    "id": "dc:forum.example.org/6",
+    "quelle": "discourse",
+    "stufe": 1,
+    "grund": "Übliches Symptom, aber ohne Seite, Code oder Messung.",
+    "titel": "Page jumps while loading",
+    "url": "https://forum.example.org/t/thema/6",
+    "ort": "forum.example.org",
+    "erstellt": "2026-11-23T00:00:00.000Z",
+    "sprache": "javascript",
+    "tags": [],
+    "wirkungRoh": {
+      "gewicht": 50,
+      "aufrufe": 40
+    },
+    "text": "When I open my page, the text jumps down a few times before everything is in place. On my phone it is worse than on the laptop. I use a few images and a font. What can I do?"
+  },
+  {
+    "id": "gd:beispiel-gd/projekt-4#4",
+    "quelle": "github-discussions",
+    "stufe": 1,
+    "grund": "Offene Frage nach Vorgehen; nichts Konkretes nachstellbar.",
+    "titel": "How do you test your plugins?",
+    "url": "https://code.example.com/beispiel-gd/projekt-4/discussions/4",
+    "ort": "beispiel-gd/projekt-4",
+    "erstellt": "2026-10-17T00:00:00.000Z",
+    "sprache": "typescript",
+    "labels": [],
+    "wirkungRoh": {
+      "sterne": 100,
+      "reaktionen": 0,
+      "stimmen": 1
+    },
+    "text": "I would like to write tests for my plugin and wonder how others do it. Do you start the whole tool or only call the functions? I looked at two other plugins and both do it differently."
+  },
+  {
+    "id": "gd:beispiel-gd/projekt-5#5",
+    "quelle": "github-discussions",
+    "stufe": 1,
+    "grund": "Wunsch erkennbar, Form ausdrücklich offen; der Code ist nur Anschauung.",
+    "schwierig": "Codeblock ohne Bezug zu einem Fehler",
+    "titel": "Could the config be simpler?",
+    "url": "https://code.example.com/beispiel-gd/projekt-5/discussions/5",
+    "ort": "beispiel-gd/projekt-5",
+    "erstellt": "2026-11-11T00:00:00.000Z",
+    "sprache": "javascript",
+    "labels": [
+      "ideas"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "reaktionen": 0,
+      "stimmen": 1
+    },
+    "text": "Every project I start needs the same thirty lines:\n\n```js\nexport default {\n  input: 'src/index.js',\n  output: { dir: 'dist', format: 'esm' },\n  watch: { clearScreen: false },\n};\n```\n\nCould there be some kind of preset? I do not know how it should look, only that copying the file each time feels wrong."
+  },
+  {
+    "id": "gl:beispiel-gl/projekt-5#5",
+    "quelle": "gitlab",
+    "stufe": 1,
+    "grund": "Symptom ohne Version, Diagrammart oder Beispiel.",
+    "titel": "Charts look wrong",
+    "url": "https://gitlab.example.net/beispiel-gl/projekt-5/-/issues/5",
+    "ort": "beispiel-gl/projekt-5",
+    "erstellt": "2026-11-28T00:00:00.000Z",
+    "sprache": "python",
+    "labels": [
+      "bug"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "stimmen": 0
+    },
+    "text": "After the last update some of my charts look wrong. The labels are somewhere else and the colours changed. I liked the old look more. Please bring it back."
+  },
+  {
+    "id": "gl:beispiel-gl/projekt-6#6",
+    "quelle": "gitlab",
+    "stufe": 1,
+    "grund": "Symptom mit grober Bedingung, aber ohne Größe, Version oder Protokoll.",
+    "schwierig": "anderssprachiger Text",
+    "titel": "Programm hängt sich auf",
+    "url": "https://gitlab.example.net/beispiel-gl/projekt-6/-/issues/6",
+    "ort": "beispiel-gl/projekt-6",
+    "erstellt": "2026-09-02T00:00:00.000Z",
+    "sprache": "cpp",
+    "labels": [],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "stimmen": 0
+    },
+    "text": "Beim Öffnen größerer Projekte hängt sich das Programm bei mir auf. Manchmal geht es nach einer Minute weiter, manchmal muss ich es beenden. Bei kleinen Projekten ist alles in Ordnung. Woran kann das liegen?"
+  },
+  {
+    "id": "gh:beispiel-gh/projekt-10#10",
+    "quelle": "github",
+    "stufe": 2,
+    "grund": "Meldung, Stelle und Versionsgrenze sind da; das Beispiel fehlt.",
+    "titel": "TypeError after upgrading from 2.3 to 2.4",
+    "url": "https://code.example.com/beispiel-gh/projekt-10/issues/10",
+    "ort": "beispiel-gh/projekt-10",
+    "erstellt": "2026-10-07T00:00:00.000Z",
+    "sprache": "javascript",
+    "labels": [
+      "bug"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "reaktionen": 0
+    },
+    "text": "Since the upgrade from 2.3.1 to 2.4.0 our build stops with\n\n```\nTypeError: Cannot read properties of undefined (reading 'map')\n    at collectChunks (/app/node_modules/buendler/lib/chunks.js:88:21)\n    at finish (/app/node_modules/buendler/lib/index.js:140:5)\n```\n\nGoing back to 2.3.1 fixes it. I cannot share the project, but we use dynamic imports in many places."
+  },
+  {
+    "id": "gh:beispiel-gh/projekt-11#11",
+    "quelle": "github",
+    "stufe": 2,
+    "grund": "Bedingung und Vermutung zur Stelle klar; Aufruf und Datei fehlen.",
+    "titel": "KeyError when a column name contains a trailing space",
+    "url": "https://code.example.com/beispiel-gh/projekt-11/issues/11",
+    "ort": "beispiel-gh/projekt-11",
+    "erstellt": "2026-11-26T00:00:00.000Z",
+    "sprache": "python",
+    "labels": [
+      "bug"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "reaktionen": 0
+    },
+    "text": "Reading a table fails with a KeyError as soon as one header has a space at the end. Removing the space in the file helps. I think the names are trimmed when the header is read but not when the columns are looked up. Version 1.9."
+  },
+  {
+    "id": "gh:beispiel-gh/projekt-12#12",
+    "quelle": "github",
+    "stufe": 2,
+    "grund": "Funktion und Versionsgrenze genannt; verkleinertes Beispiel fehlt ausdrücklich.",
+    "titel": "Wrong type inferred for optional tuple members",
+    "url": "https://code.example.com/beispiel-gh/projekt-12/issues/12",
+    "ort": "beispiel-gh/projekt-12",
+    "erstellt": "2026-11-19T00:00:00.000Z",
+    "sprache": "typescript",
+    "labels": [
+      "bug",
+      "help wanted"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "reaktionen": 0
+    },
+    "text": "For a tuple with an optional last member, the helper `Tail` returns a union with `undefined` instead of an optional member. It worked in 5.1 and is wrong since 5.2. I noticed it in a larger code base and have not reduced it yet."
+  },
+  {
+    "id": "gh:beispiel-gh/projekt-13#13",
+    "quelle": "github",
+    "stufe": 2,
+    "grund": "Wunsch mit genauer Eingabe und Ausgabe; wo es im Code sitzt, bleibt offen.",
+    "schwierig": "Feature-Gesuch mit genauer Vorgabe",
+    "titel": "Add an option to print durations in seconds",
+    "url": "https://code.example.com/beispiel-gh/projekt-13/issues/13",
+    "ort": "beispiel-gh/projekt-13",
+    "erstellt": "2026-11-30T00:00:00.000Z",
+    "sprache": "javascript",
+    "labels": [
+      "enhancement",
+      "good first issue"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "reaktionen": 0
+    },
+    "text": "The report prints durations in milliseconds only. Please add `--unit s`.\n\nInput: a run of 2500 ms\nNow: `total 2500ms`\nWanted: `total 2.5s`"
+  },
+  {
+    "id": "so:7",
+    "quelle": "stackoverflow",
+    "stufe": 2,
+    "grund": "Meldung im Wortlaut und Betriebssystem genannt; der Code fehlt.",
+    "titel": "asyncio: \"Event loop is closed\" only on Windows",
+    "url": "https://fragen.example.com/questions/7",
+    "ort": "fragen.example.com",
+    "erstellt": "2026-11-01T00:00:00.000Z",
+    "sprache": "python",
+    "tags": [
+      "python",
+      "asyncio"
+    ],
+    "wirkungRoh": {
+      "aufrufe": 210,
+      "punkte": 2
+    },
+    "text": "My script finishes its work and then prints \"RuntimeError: Event loop is closed\" at the very end. It only happens on Windows, the same script is quiet on Linux. I use asyncio.run with a client session from an HTTP library. Python 3.12. How do I shut it down correctly?"
+  },
+  {
+    "id": "so:8",
+    "quelle": "stackoverflow",
+    "stufe": 2,
+    "grund": "Aufrufe, Eingabe und falsches Ergebnis genannt; der genaue Code fehlt.",
+    "titel": "Date is one day off for users in America",
+    "url": "https://fragen.example.com/questions/8",
+    "ort": "fragen.example.com",
+    "erstellt": "2026-09-22T00:00:00.000Z",
+    "sprache": "javascript",
+    "tags": [
+      "javascript"
+    ],
+    "wirkungRoh": {
+      "aufrufe": 95,
+      "punkte": 1
+    },
+    "text": "I store a date like 2026-03-05 from a date input and show it with toLocaleDateString. Users in America see the fourth of March, users in Europe see the fifth. I suspect new Date with only a date uses UTC. How do I show the day that was entered?"
+  },
+  {
+    "id": "so:9",
+    "quelle": "stackoverflow",
+    "stufe": 2,
+    "grund": "Meldung und auffällige Bedingung genannt; der Code ist nur beschrieben.",
+    "titel": "ConcurrentModificationException although I only use one thread",
+    "url": "https://fragen.example.com/questions/9",
+    "ort": "fragen.example.com",
+    "erstellt": "2026-11-23T00:00:00.000Z",
+    "sprache": "java",
+    "tags": [
+      "java"
+    ],
+    "wirkungRoh": {
+      "aufrufe": 77,
+      "punkte": -1
+    },
+    "text": "I remove entries from a list inside a for-each loop and get\n\njava.util.ConcurrentModificationException\n\nThere is only one thread in my program. It does not happen when the removed entry is the second to last one. Why?"
+  },
+  {
+    "id": "so:10",
+    "quelle": "stackoverflow",
+    "stufe": 2,
+    "grund": "Meldung und Gegenprobe genannt; Typen und Code fehlen.",
+    "titel": "Property does not exist on type never after filter",
+    "url": "https://fragen.example.com/questions/10",
+    "ort": "fragen.example.com",
+    "erstellt": "2026-10-17T00:00:00.000Z",
+    "sprache": "typescript",
+    "tags": [
+      "typescript"
+    ],
+    "wirkungRoh": {
+      "aufrufe": 120,
+      "punkte": 1
+    },
+    "text": "After I filter a list by a type guard, the compiler says \"Property 'name' does not exist on type 'never'\" in the next line. The guard checks two string literals. If I write the check directly in an if, it works. What is different with filter?"
+  },
+  {
+    "id": "dc:forum.example.org/7",
+    "quelle": "discourse",
+    "stufe": 2,
+    "grund": "Meldung, Dateiname und Systemstand genannt; die Build-Einstellungen fehlen.",
+    "titel": "Wheel built on newer system not accepted on older one",
+    "url": "https://forum.example.org/t/thema/7",
+    "ort": "forum.example.org",
+    "erstellt": "2026-11-11T00:00:00.000Z",
+    "sprache": "python",
+    "tags": [],
+    "wirkungRoh": {
+      "gewicht": 50,
+      "aufrufe": 40
+    },
+    "text": "pip refuses my wheel on an older machine: \"is not a supported wheel on this platform\". The file name ends with manylinux_2_39_x86_64, the old machine has glibc 2.31. Which setting of the build decides that number?"
+  },
+  {
+    "id": "dc:forum.example.org/8",
+    "quelle": "discourse",
+    "stufe": 2,
+    "grund": "Meldung und Situation klar, das Ziel genannt; der Code fehlt.",
+    "titel": "error[E0502] when pushing inside a loop over the same vector",
+    "url": "https://forum.example.org/t/thema/8",
+    "ort": "forum.example.org",
+    "erstellt": "2026-11-28T00:00:00.000Z",
+    "sprache": "rust",
+    "tags": [],
+    "wirkungRoh": {
+      "gewicht": 50,
+      "aufrufe": 40
+    },
+    "text": "I get error[E0502]: cannot borrow `items` as mutable because it is also borrowed as immutable. It happens when I push to a vector while iterating over it. I understand the rule but need the new elements to be visited as well."
+  },
+  {
+    "id": "gd:beispiel-gd/projekt-6#6",
+    "quelle": "github-discussions",
+    "stufe": 2,
+    "grund": "Bedingung, Version und Option genannt; der Aufbau zum Nachstellen fehlt.",
+    "titel": "Watch mode misses changes inside a linked folder",
+    "url": "https://code.example.com/beispiel-gd/projekt-6/discussions/6",
+    "ort": "beispiel-gd/projekt-6",
+    "erstellt": "2026-09-02T00:00:00.000Z",
+    "sprache": "javascript",
+    "labels": [
+      "help"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "reaktionen": 0,
+      "stimmen": 1
+    },
+    "text": "Changes in a folder that is linked with a symlink do not trigger a rebuild. Changes in normal folders do. Version 3.2 on Linux. The option `followSymlinks` is set to true and does not change anything."
+  },
+  {
+    "id": "gd:beispiel-gd/projekt-7#7",
+    "quelle": "github-discussions",
+    "stufe": 2,
+    "grund": "Hook, Bedingung und Code vorhanden; ob es Absicht ist, geht aus dem Text nicht hervor und die Config fehlt.",
+    "titel": "Plugin hook is called twice",
+    "url": "https://code.example.com/beispiel-gd/projekt-7/discussions/7",
+    "ort": "beispiel-gd/projekt-7",
+    "erstellt": "2026-10-07T00:00:00.000Z",
+    "sprache": "typescript",
+    "labels": [
+      "help"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "reaktionen": 0,
+      "stimmen": 1
+    },
+    "text": "Our `afterBuild` hook runs twice per build since we added a second output format.\n\n```ts\nexport default definePlugin({\n  name: 'groesse',\n  afterBuild(ctx) { console.log('done', ctx.format); },\n});\n```\n\nWith one format it runs once. Is it meant to run once per format? The documentation only says \"after the build\"."
+  },
+  {
+    "id": "gl:beispiel-gl/projekt-7#7",
+    "quelle": "gitlab",
+    "stufe": 2,
+    "grund": "Meldung, Funktion und Bedingung genannt; Version und genauer Aufruf fehlen.",
+    "titel": "panic: assignment to entry in nil map on first start",
+    "url": "https://gitlab.example.net/beispiel-gl/projekt-7/-/issues/7",
+    "ort": "beispiel-gl/projekt-7",
+    "erstellt": "2026-11-26T00:00:00.000Z",
+    "sprache": "go",
+    "labels": [
+      "bug"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "stimmen": 0
+    },
+    "text": "On the very first start, when no settings file exists yet, the program stops with\n\npanic: assignment to entry in nil map\n\ngoroutine 1 [running]:\nmain.(*Settings).Set(...)\n\nAs soon as a settings file exists, even an empty one, it works."
+  },
+  {
+    "id": "gl:beispiel-gl/projekt-8#8",
+    "quelle": "gitlab",
+    "stufe": 2,
+    "grund": "Bedingung, Version und Vermutung zur Codierung genannt; der Exportbefehl fehlt.",
+    "schwierig": "anderssprachiger Text",
+    "titel": "La exportación pierde los acentos",
+    "url": "https://gitlab.example.net/beispiel-gl/projekt-8/-/issues/8",
+    "ort": "beispiel-gl/projekt-8",
+    "erstellt": "2026-11-19T00:00:00.000Z",
+    "sprache": "python",
+    "labels": [
+      "bug"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "stimmen": 0
+    },
+    "text": "Al exportar a CSV en Windows, los acentos aparecen como \"Ã¡\" al abrir el archivo en la hoja de cálculo. En Linux el mismo archivo se ve bien. Versión 2.6. Creo que falta la marca BOM o la codificación al escribir el archivo."
+  },
+  {
+    "id": "gl:beispiel-gl/projekt-9#9",
+    "quelle": "gitlab",
+    "stufe": 2,
+    "grund": "Statuscode, Grenze und Aufbau genannt; gezeigt ist der falsche Teil der Einstellungen.",
+    "schwierig": "Codeblock ohne Bezug zum Fehler, Text trotzdem brauchbar",
+    "titel": "Upload fails for files larger than 100 MB",
+    "url": "https://gitlab.example.net/beispiel-gl/projekt-9/-/issues/9",
+    "ort": "beispiel-gl/projekt-9",
+    "erstellt": "2026-11-30T00:00:00.000Z",
+    "sprache": "javascript",
+    "labels": [
+      "bug"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "stimmen": 0
+    },
+    "text": "Uploads up to 100 MB work, anything larger ends with status 413 after a few seconds. I use the default setup from the docs with the reverse proxy in front. The app itself is configured for 500 MB.\n\n```yaml\napp:\n  title: Files\n  theme: light\n  language: en\n```"
+  },
+  {
+    "id": "gd:beispiel-gd/projekt-8#8",
+    "quelle": "github-discussions",
+    "stufe": 2,
+    "grund": "Feste Grenze und wirksame Option genannt; der Aufruf fehlt, das lange Protokoll hilft kaum.",
+    "schwierig": "sehr langes Protokoll",
+    "titel": "Worker stops after exactly 95 batches",
+    "url": "https://code.example.com/beispiel-gd/projekt-8/discussions/8",
+    "ort": "beispiel-gd/projekt-8",
+    "erstellt": "2026-11-01T00:00:00.000Z",
+    "sprache": "python",
+    "labels": [],
+    "wirkungRoh": {
+      "sterne": 100,
+      "reaktionen": 0,
+      "stimmen": 1
+    },
+    "text": "The worker always stops after 95 batches, no matter how large they are. There is no message, the process simply waits. With `prefetch=1` it runs through. Version 0.14. Full log:\n\n```\n[0001] worker 0 processed batch 1000 in 20 ms, queue length 0\n[0002] worker 1 processed batch 1001 in 27 ms, queue length 13\n[0003] worker 2 processed batch 1002 in 34 ms, queue length 26\n[0004] worker 3 processed batch 1003 in 41 ms, queue length 39\n[0005] worker 0 processed batch 1004 in 48 ms, queue length 2\n[0006] worker 1 processed batch 1005 in 24 ms, queue length 15\n[0007] worker 2 processed batch 1006 in 31 ms, queue length 28\n[0008] worker 3 processed batch 1007 in 38 ms, queue length 41\n[0009] worker 0 processed batch 1008 in 45 ms, queue length 4\n[0010] worker 1 processed batch 1009 in 21 ms, queue length 17\n[0011] worker 2 processed batch 1010 in 28 ms, queue length 30\n[0012] worker 3 processed batch 1011 in 35 ms, queue length 43\n[0013] worker 0 processed batch 1012 in 42 ms, queue length 6\n[0014] worker 1 processed batch 1013 in 49 ms, queue length 19\n[0015] worker 2 processed batch 1014 in 25 ms, queue length 32\n[0016] worker 3 processed batch 1015 in 32 ms, queue length 45\n[0017] worker 0 processed batch 1016 in 39 ms, queue length 8\n[0018] worker 1 processed batch 1017 in 46 ms, queue length 21\n[0019] worker 2 processed batch 1018 in 22 ms, queue length 34\n[0020] worker 3 processed batch 1019 in 29 ms, queue length 47\n[0021] worker 0 processed batch 1020 in 36 ms, queue length 10\n[0022] worker 1 processed batch 1021 in 43 ms, queue length 23\n[0023] worker 2 processed batch 1022 in 50 ms, queue length 36\n[0024] worker 3 processed batch 1023 in 26 ms, queue length 49\n[0025] worker 0 processed batch 1024 in 33 ms, queue length 12\n[0026] worker 1 processed batch 1025 in 40 ms, queue length 25\n[0027] worker 2 processed batch 1026 in 47 ms, queue length 38\n[0028] worker 3 processed batch 1027 in 23 ms, queue length 1\n[0029] worker 0 processed batch 1028 in 30 ms, queue length 14\n[0030] worker 1 processed batch 1029 in 37 ms, queue length 27\n[0031] worker 2 processed batch 1030 in 44 ms, queue length 40\n[0032] worker 3 processed batch 1031 in 20 ms, queue length 3\n[0033] worker 0 processed batch 1032 in 27 ms, queue length 16\n[0034] worker 1 processed batch 1033 in 34 ms, queue length 29\n[0035] worker 2 processed batch 1034 in 41 ms, queue length 42\n[0036] worker 3 processed batch 1035 in 48 ms, queue length 5\n[0037] worker 0 processed batch 1036 in 24 ms, queue length 18\n[0038] worker 1 processed batch 1037 in 31 ms, queue length 31\n[0039] worker 2 processed batch 1038 in 38 ms, queue length 44\n[0040] worker 3 processed batch 1039 in 45 ms, queue length 7\n[0041] worker 0 processed batch 1040 in 21 ms, queue length 20\n[0042] worker 1 processed batch 1041 in 28 ms, queue length 33\n[0043] worker 2 processed batch 1042 in 35 ms, queue length 46\n[0044] worker 3 processed batch 1043 in 42 ms, queue length 9\n[0045] worker 0 processed batch 1044 in 49 ms, queue length 22\n[0046] worker 1 processed batch 1045 in 25 ms, queue length 35\n[0047] worker 2 processed batch 1046 in 32 ms, queue length 48\n[0048] worker 3 processed batch 1047 in 39 ms, queue length 11\n[0049] worker 0 processed batch 1048 in 46 ms, queue length 24\n[0050] worker 1 processed batch 1049 in 22 ms, queue length 37\n[0051] worker 2 processed batch 1050 in 29 ms, queue length 0\n[0052] worker 3 processed batch 1051 in 36 ms, queue length 13\n[0053] worker 0 processed batch 1052 in 43 ms, queue length 26\n[0054] worker 1 processed batch 1053 in 50 ms, queue length 39\n[0055] worker 2 processed batch 1054 in 26 ms, queue length 2\n[0056] worker 3 processed batch 1055 in 33 ms, queue length 15\n[0057] worker 0 processed batch 1056 in 40 ms, queue length 28\n[0058] worker 1 processed batch 1057 in 47 ms, queue length 41\n[0059] worker 2 processed batch 1058 in 23 ms, queue length 4\n[0060] worker 3 processed batch 1059 in 30 ms, queue length 17\n[0061] worker 0 processed batch 1060 in 37 ms, queue length 30\n[0062] worker 1 processed batch 1061 in 44 ms, queue length 43\n[0063] worker 2 processed batch 1062 in 20 ms, queue length 6\n[0064] worker 3 processed batch 1063 in 27 ms, queue length 19\n[0065] worker 0 processed batch 1064 in 34 ms, queue length 32\n[0066] worker 1 processed batch 1065 in 41 ms, queue length 45\n[0067] worker 2 processed batch 1066 in 48 ms, queue length 8\n[0068] worker 3 processed batch 1067 in 24 ms, queue length 21\n[0069] worker 0 processed batch 1068 in 31 ms, queue length 34\n[0070] worker 1 processed batch 1069 in 38 ms, queue length 47\n[0071] worker 2 processed batch 1070 in 45 ms, queue length 10\n[0072] worker 3 processed batch 1071 in 21 ms, queue length 23\n[0073] worker 0 processed batch 1072 in 28 ms, queue length 36\n[0074] worker 1 processed batch 1073 in 35 ms, queue length 49\n[0075] worker 2 processed batch 1074 in 42 ms, queue length 12\n[0076] worker 3 processed batch 1075 in 49 ms, queue length 25\n[0077] worker 0 processed batch 1076 in 25 ms, queue length 38\n[0078] worker 1 processed batch 1077 in 32 ms, queue length 1\n[0079] worker 2 processed batch 1078 in 39 ms, queue length 14\n[0080] worker 3 processed batch 1079 in 46 ms, queue length 27\n[0081] worker 0 processed batch 1080 in 22 ms, queue length 40\n[0082] worker 1 processed batch 1081 in 29 ms, queue length 3\n[0083] worker 2 processed batch 1082 in 36 ms, queue length 16\n[0084] worker 3 processed batch 1083 in 43 ms, queue length 29\n[0085] worker 0 processed batch 1084 in 50 ms, queue length 42\n[0086] worker 1 processed batch 1085 in 26 ms, queue length 5\n[0087] worker 2 processed batch 1086 in 33 ms, queue length 18\n[0088] worker 3 processed batch 1087 in 40 ms, queue length 31\n[0089] worker 0 processed batch 1088 in 47 ms, queue length 44\n[0090] worker 1 processed batch 1089 in 23 ms, queue length 7\n[0091] worker 2 processed batch 1090 in 30 ms, queue length 20\n[0092] worker 3 processed batch 1091 in 37 ms, queue length 33\n[0093] worker 0 processed batch 1092 in 44 ms, queue length 46\n[0094] worker 1 processed batch 1093 in 20 ms, queue length 9\n[0095] worker 2 processed batch 1094 in 27 ms, queue length 22\n```"
+  },
+  {
+    "id": "gh:beispiel-gh/projekt-14#14",
+    "quelle": "github",
+    "stufe": 3,
+    "grund": "Aufruf, Ergebnis, Erwartung und Versionsgrenze in einem Satz.",
+    "schwierig": "kurze, aber eindeutige Meldung",
+    "titel": "parse(\"\") returns undefined instead of []",
+    "url": "https://code.example.com/beispiel-gh/projekt-14/issues/14",
+    "ort": "beispiel-gh/projekt-14",
+    "erstellt": "2026-09-22T00:00:00.000Z",
+    "sprache": "javascript",
+    "labels": [
+      "bug"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "reaktionen": 0
+    },
+    "text": "`parse(\"\")` returns `undefined` since 1.4.0, before it returned `[]`."
+  },
+  {
+    "id": "gh:beispiel-gh/projekt-15#15",
+    "quelle": "github",
+    "stufe": 3,
+    "grund": "Vollständig ausgefüllte Vorlage; Eingabe, Ergebnis und Erwartung zeigen, dass ganze Tage wegfallen.",
+    "schwierig": "ausgefüllte Issue-Vorlage",
+    "titel": "[Bug]: Durations over 24 hours are cut",
+    "url": "https://code.example.com/beispiel-gh/projekt-15/issues/15",
+    "ort": "beispiel-gh/projekt-15",
+    "erstellt": "2026-11-23T00:00:00.000Z",
+    "sprache": "python",
+    "labels": [
+      "bug"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "reaktionen": 0
+    },
+    "text": "### Describe the bug\n\n`format_duration` drops full days.\n\n### Steps to reproduce\n\n1. `pip install dauerwerk==0.8.2`\n2. Run\n\n```python\nfrom dauerwerk import format_duration\nprint(format_duration(90000))\n```\n\n### Expected behavior\n\n`25:00:00`\n\n### Actual behavior\n\n`01:00:00`\n\n### Environment\n\nPython 3.12, Linux"
+  },
+  {
+    "id": "gh:beispiel-gh/projekt-16#16",
+    "quelle": "github",
+    "stufe": 3,
+    "grund": "Lauffähiges Beispiel, und der Text nennt die Ebene, auf der die Kopie fehlt.",
+    "titel": "deepMerge changes the first argument",
+    "url": "https://code.example.com/beispiel-gh/projekt-16/issues/16",
+    "ort": "beispiel-gh/projekt-16",
+    "erstellt": "2026-10-17T00:00:00.000Z",
+    "sprache": "typescript",
+    "labels": [
+      "bug"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "reaktionen": 0
+    },
+    "text": "```ts\nimport { deepMerge } from 'mischwerk';\n\nconst defaults = { list: { a: 1 } };\ndeepMerge(defaults, { list: { b: 2 } });\nconsole.log(defaults); // { list: { a: 1, b: 2 } }\n```\n\nThe docs say that no argument is changed. The top level is copied, nested objects are not. Version 3.0.2."
+  },
+  {
+    "id": "gh:beispiel-gh/projekt-17#17",
+    "quelle": "github",
+    "stufe": 3,
+    "grund": "Lauffähiges Beispiel mit Meldung und Stelle.",
+    "titel": "Panic on slice boundary with multi-byte characters",
+    "url": "https://code.example.com/beispiel-gh/projekt-17/issues/17",
+    "ort": "beispiel-gh/projekt-17",
+    "erstellt": "2026-11-11T00:00:00.000Z",
+    "sprache": "rust",
+    "labels": [
+      "bug"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "reaktionen": 0
+    },
+    "text": "```rust\nfn main() {\n    println!(\"{}\", kurztext::truncate(\"äöü\", 3));\n}\n```\n\n```\nthread 'main' panicked at src/lib.rs:12:14:\nbyte index 3 is not a char boundary; it is inside 'ö' (bytes 2..4) of `äöü`\n```\n\n`truncate` cuts by bytes. Cutting \"aou\" to 3 works. Version 0.3.1."
+  },
+  {
+    "id": "so:11",
+    "quelle": "stackoverflow",
+    "stufe": 3,
+    "grund": "Kleinstes Beispiel mit Ergebnis und Erwartung.",
+    "titel": "Why does my default list keep growing?",
+    "url": "https://fragen.example.com/questions/11",
+    "ort": "fragen.example.com",
+    "erstellt": "2026-11-28T00:00:00.000Z",
+    "sprache": "python",
+    "tags": [
+      "python"
+    ],
+    "wirkungRoh": {
+      "aufrufe": 160,
+      "punkte": -4
+    },
+    "text": "```python\ndef add(x, items=[]):\n    items.append(x)\n    return items\n\nprint(add(1))  # [1]\nprint(add(2))  # [1, 2]  I expected [2]\n```\n\nWhy does the second call still contain the 1?"
+  },
+  {
+    "id": "so:12",
+    "quelle": "stackoverflow",
+    "stufe": 3,
+    "grund": "Ein Aufruf mit Ergebnis und Erwartung.",
+    "schwierig": "kurze, aber eindeutige Meldung",
+    "titel": "Sorting numbers gives the wrong order",
+    "url": "https://fragen.example.com/questions/12",
+    "ort": "fragen.example.com",
+    "erstellt": "2026-09-02T00:00:00.000Z",
+    "sprache": "javascript",
+    "tags": [
+      "javascript"
+    ],
+    "wirkungRoh": {
+      "aufrufe": 52,
+      "punkte": -1
+    },
+    "text": "[10, 9, 1].sort() gives [1, 10, 9] in the browser console. I expected [1, 9, 10]."
+  },
+  {
+    "id": "so:13",
+    "quelle": "stackoverflow",
+    "stufe": 3,
+    "grund": "Beispiel und Versionsgrenze zeigen auf die Schleifenvariable.",
+    "titel": "All goroutines print the same pointer value",
+    "url": "https://fragen.example.com/questions/13",
+    "ort": "fragen.example.com",
+    "erstellt": "2026-10-07T00:00:00.000Z",
+    "sprache": "go",
+    "tags": [
+      "go"
+    ],
+    "wirkungRoh": {
+      "aufrufe": 300,
+      "punkte": 5
+    },
+    "text": "With Go 1.21 this prints 3 3 3, with Go 1.22 it prints 1 2 3 in some order:\n\n    for _, v := range []int{1, 2, 3} {\n        wg.Add(1)\n        go func() { defer wg.Done(); fmt.Println(v) }()\n    }\n    wg.Wait()\n\n`wg` is a sync.WaitGroup declared above the loop. What changed between the versions?"
+  },
+  {
+    "id": "so:14",
+    "quelle": "stackoverflow",
+    "stufe": 3,
+    "grund": "Vollständiges Beispiel mit Meldung und Zeile.",
+    "titel": "Object.keys returns string[] and indexing fails",
+    "url": "https://fragen.example.com/questions/14",
+    "ort": "fragen.example.com",
+    "erstellt": "2026-11-26T00:00:00.000Z",
+    "sprache": "typescript",
+    "tags": [
+      "typescript"
+    ],
+    "wirkungRoh": {
+      "aufrufe": 410,
+      "punkte": 3
+    },
+    "text": "<p>With <code>strict</code> enabled I get error TS7053 in the last line:</p>\n<pre><code>const sizes = { s: 1, m: 2 };\nfor (const k of Object.keys(sizes)) {\n  console.log(sizes[k]);\n}</code></pre>\n<p>Element implicitly has an 'any' type because expression of type 'string' can't be used to index. Why is k not 's' | 'm'?</p>"
+  },
+  {
+    "id": "dc:forum.example.org/9",
+    "quelle": "discourse",
+    "stufe": 3,
+    "grund": "Aufruf zum Nachstellen, dazu Gegenprobe, die den Quantor eingrenzt.",
+    "schwierig": "Code im Fließtext statt im Codeblock",
+    "titel": "Regex with nested quantifier never finishes",
+    "url": "https://forum.example.org/t/thema/9",
+    "ort": "forum.example.org",
+    "erstellt": "2026-11-19T00:00:00.000Z",
+    "sprache": "python",
+    "tags": [],
+    "wirkungRoh": {
+      "gewicht": 50,
+      "aufrufe": 40
+    },
+    "text": "This call hangs in Python 3.12: re.match(r\"(a+)+$\", \"a\" * 40 + \"b\"). With 20 instead of 40 it takes under a second, and every additional character doubles the time. Without the outer plus it returns None at once."
+  },
+  {
+    "id": "dc:forum.example.org/10",
+    "quelle": "discourse",
+    "stufe": 3,
+    "grund": "Vollständiges Programm, Ergebnis je Build und die Meldung im Wortlaut.",
+    "titel": "Integer overflow only in release build",
+    "url": "https://forum.example.org/t/thema/10",
+    "ort": "forum.example.org",
+    "erstellt": "2026-11-30T00:00:00.000Z",
+    "sprache": "rust",
+    "tags": [],
+    "wirkungRoh": {
+      "gewicht": 50,
+      "aufrufe": 40
+    },
+    "text": "This prints 44 with --release and stops with \"attempt to add with overflow\" without it:\n\n```rust\nfn main() {\n    let n: u8 = std::env::args().count() as u8 + 99;\n    let sum = n + 200;\n    println!(\"{sum}\");\n}\n```\n\nI expected the same behaviour in both builds. Run it without arguments."
+  },
+  {
+    "id": "dc:forum.example.org/11",
+    "quelle": "discourse",
+    "stufe": 3,
+    "grund": "Aufruf, Ergebnis und Ziel vollständig genannt; die Lösung folgt direkt.",
+    "schwierig": "Code im Fließtext statt im Codeblock",
+    "titel": "Promise.all stops at the first rejected request",
+    "url": "https://forum.example.org/t/thema/11",
+    "ort": "forum.example.org",
+    "erstellt": "2026-11-01T00:00:00.000Z",
+    "sprache": "javascript",
+    "tags": [],
+    "wirkungRoh": {
+      "gewicht": 50,
+      "aufrufe": 40
+    },
+    "text": "Promise.all([Promise.resolve(1), Promise.reject(new Error(\"x\"))]) gives me only the rejection. I need the 1 as well and one entry per input, whether it worked or not. Is there a call for this, or do I have to wrap every promise in a catch?"
+  },
+  {
+    "id": "gd:beispiel-gd/projekt-9#9",
+    "quelle": "github-discussions",
+    "stufe": 3,
+    "grund": "Zwei Aufrufe mit Ergebnis zeigen die Ursache; die Stelle ist benannt.",
+    "titel": "Trailing slash changes the resolved URL",
+    "url": "https://code.example.com/beispiel-gd/projekt-9/discussions/9",
+    "ort": "beispiel-gd/projekt-9",
+    "erstellt": "2026-09-22T00:00:00.000Z",
+    "sprache": "javascript",
+    "labels": [
+      "help"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "reaktionen": 0,
+      "stimmen": 1
+    },
+    "text": "`new URL('b', 'https://example.com/a')` gives `https://example.com/b`, but `new URL('b', 'https://example.com/a/')` gives `https://example.com/a/b`. Our `joinPath` helper passes the base without the slash, so the last part is lost. Should the helper add the slash?"
+  },
+  {
+    "id": "gd:beispiel-gd/projekt-10#10",
+    "quelle": "github-discussions",
+    "stufe": 3,
+    "grund": "Schritte, Versionsgrenze und Stelle genannt, ganz ohne Codeblock.",
+    "schwierig": "nachstellbare Schritte ohne Codeblock",
+    "titel": "Option --quiet is ignored when it comes after the command",
+    "url": "https://code.example.com/beispiel-gd/projekt-10/discussions/10",
+    "ort": "beispiel-gd/projekt-10",
+    "erstellt": "2026-11-23T00:00:00.000Z",
+    "sprache": "python",
+    "labels": [
+      "help"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "reaktionen": 0,
+      "stimmen": 1
+    },
+    "text": "1. Create an empty folder and run `aufraeumer init`\n2. `aufraeumer --quiet run` prints nothing\n3. `aufraeumer run --quiet` prints the full log\n\nNo error in either case. Version 5.0.1; in 4.9 both forms were quiet. The option is only registered on the main parser now, see `cli.py`."
+  },
+  {
+    "id": "gl:beispiel-gl/projekt-10#10",
+    "quelle": "gitlab",
+    "stufe": 3,
+    "grund": "Lauffähiges Beispiel mit Ausgabe, Erwartung und vermuteter Stelle.",
+    "schwierig": "anderssprachiger Text",
+    "titel": "Runden bei .5 liefert unterschiedliche Ergebnisse",
+    "url": "https://gitlab.example.net/beispiel-gl/projekt-10/-/issues/10",
+    "ort": "beispiel-gl/projekt-10",
+    "erstellt": "2026-10-17T00:00:00.000Z",
+    "sprache": "python",
+    "labels": [
+      "bug"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "stimmen": 0
+    },
+    "text": "Mit Version 1.2:\n\n```python\nfrom rechenheft import runde\nprint(runde(0.5), runde(1.5), runde(2.5))\n```\n\nAusgabe: `0 2 2`\nErwartet: `1 2 3`, so steht es in der Anleitung („kaufmännisch gerundet“). Intern wird offenbar das eingebaute `round` benutzt."
+  },
+  {
+    "id": "gl:beispiel-gl/projekt-11#11",
+    "quelle": "gitlab",
+    "stufe": 3,
+    "grund": "Beispiel, Ausgabe und Erwartung zeigen die fehlende Verdopplung.",
+    "titel": "CSV export does not escape quotes",
+    "url": "https://gitlab.example.net/beispiel-gl/projekt-11/-/issues/11",
+    "ort": "beispiel-gl/projekt-11",
+    "erstellt": "2026-11-11T00:00:00.000Z",
+    "sprache": "javascript",
+    "labels": [
+      "bug",
+      "good first issue"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "stimmen": 0
+    },
+    "text": "```js\nimport { toCsv } from 'tabellix';\nconsole.log(toCsv([['a \"b\" c', 'd']]));\n// \"a \"b\" c\",d\n```\n\nExpected `\"a \"\"b\"\" c\",d`. Quotes inside a field have to be doubled. Fields without quotes are fine. Version 2.1.0."
+  },
+  {
+    "id": "gl:beispiel-gl/projekt-12#12",
+    "quelle": "gitlab",
+    "stufe": 3,
+    "grund": "Schritte, Ergebnis, Erwartung und Versionsgrenze; die Eingabe ist eine leere Datei.",
+    "schwierig": "anderssprachiger Text",
+    "titel": "空のファイルで例外が発生する",
+    "url": "https://gitlab.example.net/beispiel-gl/projekt-12/-/issues/12",
+    "ort": "beispiel-gl/projekt-12",
+    "erstellt": "2026-11-28T00:00:00.000Z",
+    "sprache": "cpp",
+    "labels": [
+      "bug"
+    ],
+    "wirkungRoh": {
+      "sterne": 100,
+      "forks": 10,
+      "stimmen": 0
+    },
+    "text": "空のファイルを読み込むと例外が発生します。バージョン 3.3.0 から起きます。3.2 では空のリストが返りました。\n\n1. `touch leer.txt`\n2. `zeilenleser leer.txt`\n\n結果: `std::out_of_range`\n期待: 何も出力せずに終了する"
+  }
+]
