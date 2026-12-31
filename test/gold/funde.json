@@ -1051,7 +1051,7 @@
     "quelle": "stackoverflow",
     "stufe": 3,
     "grund": "Beispiel und Versionsgrenze zeigen auf die Schleifenvariable.",
-    "titel": "All goroutines print the same pointer value",
+    "titel": "All goroutines print the same value",
     "url": "https://fragen.example.com/questions/13",
     "ort": "fragen.example.com",
     "erstellt": "2026-10-07T00:00:00.000Z",
@@ -1082,7 +1082,7 @@
       "aufrufe": 410,
       "punkte": 3
     },
-    "text": "<p>With <code>strict</code> enabled I get error TS7053 in the last line:</p>\n<pre><code>const sizes = { s: 1, m: 2 };\nfor (const k of Object.keys(sizes)) {\n  console.log(sizes[k]);\n}</code></pre>\n<p>Element implicitly has an 'any' type because expression of type 'string' can't be used to index. Why is k not 's' | 'm'?</p>"
+    "text": "With strict enabled I get error TS7053 in the last line:\n\n```\nconst sizes = { s: 1, m: 2 };\nfor (const k of Object.keys(sizes)) {\n  console.log(sizes[k]);\n}\n```\n\nElement implicitly has an 'any' type because expression of type 'string' can't be used to index. Why is k not 's' | 'm'?"
   },
   {
     "id": "dc:forum.example.org/9",

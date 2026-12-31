@@ -14,6 +14,8 @@ die von Hand in Stufen von 0 bis 3 eingeteilt sind. Der Befehl liest nur Dateien
 - Alter und Sprache kommen in der Einstufungsregel nicht vor, das Alter läuft nach einem festen Muster über die Liste.
   Ihre Zeilen in der Signal-Tabelle sagen deshalb nichts darüber, ob diese Signale im Alltag nützen: Wer nach zwei Jahren
   noch fragt, ist vielleicht längst weg, auch wenn der Text gut ist.
+- Auch Labels und Stimmen zählen für die Einstufung nicht. Sie sind von Hand vergeben, und ihr Beitrag beruht auf nur fünf
+  beziehungsweise sechs Funden.
 - Foren-Beispiele stehen mit vollem Text da. Der Scan sieht dort heute nur einen kurzen Schnipsel.
 
 Brauchbar ist der Satz als Netz gegen Rückschritte und zum Vergleich zweier Fassungen der Bewertung.
@@ -29,8 +31,8 @@ Die Frage lautet: Käme jemand mit Kenntnis der Technik allein mit diesem Text z
 | 2 | Fehler genau benannt und ein Anhaltspunkt, aber eine Lücke bleibt |
 | 3 | Nachstellbar, und der Text grenzt die Ursache ein |
 
-Merkmale und Grenzfälle stehen in [`test/gold/README.md`](../test/gold/README.md). Die Regel stand vor den Beispielen fest
-und die Einstufung vor der ersten Rechnung; danach wurde keine Stufe geändert.
+Merkmale und Grenzfälle stehen in [`test/gold/README.md`](../test/gold/README.md). Regel und Einstufung
+standen vor der ersten Rechnung fest; danach wurde keine Stufe geändert.
 
 ## Kennzahlen
 
@@ -107,14 +109,20 @@ besser, bei den schwierigen ist sie nicht besser als Zufall. Code ist das einzig
   HTML-Kommentar, und die Überschriften machen den Text lang genug, um dem Abzug für kurze Texte zu entgehen.
 - **Kurze, genaue Meldungen kommen zu schlecht weg.** Aufruf, Ergebnis und Erwartung in einem Satz bringen keine Punkte,
   unter 80 Zeichen kostet es sogar 15.
-- **Alter und Stimmen drücken gute Texte.** Das ist gewollt, weil sie etwas anderes messen als der Text, verschiebt hier
-  aber die Reihenfolge.
+- **Das Alter drückt gute Texte.** Das ist gewollt, weil es etwas anderes misst als der Text, verschiebt hier aber die
+  Reihenfolge. Minuspunkte bei Stimmen treffen einzelne gute Texte, helfen im Schnitt aber leicht.
 
 ## Netz im Test
 
 `test/messen.test.mjs` schlägt fehl, wenn eine Kennzahl deutlich unter `test/gold/ausgangswert.json` fällt, und nennt die
 Funde mit geänderten Punkten. Die Toleranz entspricht dem, was ein einzelner Fund mit 15 Punkten Unterschied höchstens
-bewirkt. Nach einer gewollten Änderung der Bewertung den Ausgangswert erneuern und die Zahlen oben ersetzen:
+bewirkt.
+
+Das Netz ist grob: Von den sieben Signalen fällt nur ein Ausfall von Code auf. Alle anderen lassen sich einzeln oder
+zusammen entfernen, ohne dass der Test rot wird. Er gibt geänderte Punktzahlen aber immer als Info aus (`# so:8 …`). Die
+Richtung der einzelnen Punkte prüft `test/score.test.mjs`.
+
+Nach einer gewollten Änderung der Bewertung den Ausgangswert erneuern und die Zahlen oben ersetzen:
 
 ```sh
 node tools/messen.mjs --ausgangswert > test/gold/ausgangswert.json

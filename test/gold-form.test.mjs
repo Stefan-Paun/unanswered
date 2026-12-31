@@ -36,5 +36,6 @@ test('Beispielsatz: nur Beispiel-Domains, keine Mailadressen und keine persönli
   assert.ok(adressen.length >= funde.length);
   for (const host of adressen) assert.match(host, /^(?:[\w-]+\.)*example\.(?:com|org|net)$/);
   assert.ok(!/[\w.+-]+@[\w-]+\.[a-z]{2,}/i.test(roh), 'Mailadresse');
+  assert.ok(!/\b(?:github|gitlab|stackoverflow|npmjs|pypi|discourse)\.(?:com|org|io)\b/i.test(roh), 'echte Adresse ohne Protokoll');
   assert.ok(!/www\.|\/Users\/|\/home\/|[A-Z]:\\\\Users/i.test(roh), 'Adresse ohne Protokoll oder Pfad');
 });

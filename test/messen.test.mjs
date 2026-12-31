@@ -14,7 +14,7 @@ const funde = await lies('funde.json');
 const ausgang = await lies('ausgangswert.json');
 
 // So viel verschiebt höchstens ein einzelner Fund, der 15 Punkte (ein übliches Signal) verliert oder gewinnt, leicht aufgerundet.
-// Ein Grenzfall allein macht den Test also nicht rot, mehrere in dieselbe Richtung schon.
+// Ein Grenzfall allein macht den Test also nicht rot. Grenzen des Netzes: docs/goldsatz.md, „Netz im Test“.
 const TOLERANZ = { spearman: 0.03, paare: 0.015, oben10: 0.07, oben20: 0.055 };
 
 function meldung(m) {
@@ -29,8 +29,11 @@ function meldung(m) {
   ].join('\n');
 }
 
-test('Bewertung: Kennzahlen fallen nicht unter den Ausgangswert', () => {
-  const text = meldung(messe(funde));
+test('Bewertung: Kennzahlen fallen nicht unter den Ausgangswert', (t) => {
+  const m = messe(funde);
+  // Auch ohne Rückschritt sichtbar machen, was sich verschoben hat; das allein ist kein Fehler.
+  for (const v of verschiebungen(ausgang, m)) t.diagnostic(`${v.id} (Stufe ${v.stufe}): ${v.vorher ?? 'neu'} → ${v.nachher} Punkte`);
+  const text = meldung(m);
   assert.ok(text === null, text ?? '');
 });
 

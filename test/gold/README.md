@@ -1,7 +1,7 @@
 # Beispielsatz: Einstufung der Lösbarkeit
 
-`funde.json` enthält erfundene Funde mit einer Stufe von 0 bis 3. Die Regel hier stand vor den Beispielen fest,
-die Beispiele vor der ersten Rechnung. **Einstufungen werden nicht an das Ergebnis der Bewertung angepasst.**
+`funde.json` enthält erfundene Funde mit einer Stufe von 0 bis 3. Regel und Beispiele standen fest,
+bevor zum ersten Mal gerechnet wurde. **Einstufungen werden nicht an das Ergebnis der Bewertung angepasst.**
 Was die Zahlen aussagen und was nicht, steht in [`docs/goldsatz.md`](../../docs/goldsatz.md).
 
 ## Die Frage
