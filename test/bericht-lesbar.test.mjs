@@ -63,6 +63,7 @@ test('jeder Text hat mindestens 4,5:1 auf seinem Hintergrund', () => {
   const paare = [
     ['body', 'body'], ['.sub', 'body'], ['small', 'body'], ['code', 'body'], ['footer', 'body'], ['.leer', 'body'], ['.err', 'body'],
     ['a', 'body'], ['thead th', 'body'], ['caption', 'body'], ['td.g', 'body'], ['h2', 'body'], ['.vgl', 'body'], ['.stat', 'body'], ['.vl small', 'body'],
+    ['td[data-name]::before', 'body'],
     ['body', '.hinweis'],
     ['.ab', '.ab.neu'], ['.ab', '.ab.steigt'], ['.ab', '.ab.geloest'], ['.ab', '.ab.lange'], ['.ab', '.ab.weg'],
   ];
@@ -70,8 +71,13 @@ test('jeder Text hat mindestens 4,5:1 auf seinem Hintergrund', () => {
     const k = kontrast(wert(css, text, 'color'), wert(css, grund, 'background'));
     assert.ok(k >= 4.5, `${text} auf ${grund}: ${k.toFixed(2)}`);
   }
-  // Kein Abzeichen setzt eine eigene Textfarbe, die an der Tabelle oben vorbeiginge.
-  assert.ok(!/\.ab\.[a-z]+\{[^}]*[;{]color:/.test(css));
+  // Jede Textfarbe im CSS muss oben stehen; Deckkraft würde die Rechnung umgehen.
+  const bekannt = new Set([...paare.map(([t]) => t), '.q']);
+  for (const [, selektoren, rumpf] of css.matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
+    if (!/(^|;)\s*color:/.test(rumpf)) continue;
+    for (const s of selektoren.split(',')) assert.ok(bekannt.has(s.trim()), `Textfarbe ohne Kontrastprüfung: ${s.trim()}`);
+  }
+  assert.ok(!/opacity/.test(css));
   const marken = [...bericht.matchAll(/class="q" style="background:(#[0-9a-f]{6})"/g)].map((m) => m[1]);
   assert.equal(marken.length, namen.length + 1, 'auch die unbekannte Quelle hat eine Farbe');
   for (const m of marken) assert.ok(kontrast(wert(css, '.q', 'color'), m) >= 4.5, `Quelle auf ${m}`);
@@ -79,6 +85,9 @@ test('jeder Text hat mindestens 4,5:1 auf seinem Hintergrund', () => {
 
 test('die Zahl steht neben dem Balken, nicht darin', () => {
   assert.match(bericht, /<span class="bar"><span class="spur"><i style="width:100%;background:#50fa7b"><\/i><\/span><b>100<\/b><\/span>/);
+  assert.ok(bericht.includes('<i style="width:40%;background:#ff79c6"></i></span><b>40</b>'), 'Füllung folgt dem Wert');
+  assert.equal(wert(css, '.spur i', 'display'), 'block');
+  assert.equal(wert(css, '.spur i', 'height'), '100%');
   assert.ok(!/\.bar b\{[^}]*position/.test(css));
   // Gleich lange Spuren, sonst sind Lösbarkeit und Wirkung nicht vergleichbar: Die Spaltenköpfe sind verschieden breit.
   assert.equal(wert(teile(css).breit, '.spur', 'flex'), '0 0 70px');
@@ -121,6 +130,17 @@ test('unter 640 px: Zeile als Block, Titel oben, Zahlen in einer Reihe mit Namen
   assert.equal(wert(schmal, 'tbody tr', 'display'), 'grid');
   assert.equal(wert(schmal, 'td.p', 'grid-row'), '1');
   assert.equal(wert(schmal, 'td.p', 'grid-column'), '1/-1');
+  // Gesamt, Lösbarkeit, Wirkung, Kürzel nebeneinander
+  assert.equal(wert(schmal, 'tbody tr', 'grid-template-columns').split(' ').length, 4);
+  for (const s of ['table', 'caption', 'tbody']) assert.equal(wert(schmal, s, 'display'), 'block');
+  assert.equal(wert(schmal, '.vl li', 'flex-wrap'), 'wrap');
+  assert.ok(bericht.includes('<meta name="viewport" content="width=device-width,initial-scale=1">'));
+  // Nichts darf breiter werden als der Bildschirm: kein festes Mindestmaß, Umbruchverbot nur für Kurzes.
+  assert.ok(!/min-width:\s*\d{3,}/.test(css.replace(/@media[^{]*/, '')));
+  const fest = [...css.matchAll(/([^{}]+)\{[^{}]*white-space:\s*nowrap/g)].map((m) => m[1].trim());
+  assert.deepEqual(fest.sort(), ['.bar b', '.q', 'thead', 'thead th']);
+  // Spaltenköpfe nur optisch verstecken, sonst fehlen sie Vorleseprogrammen.
+  assert.ok(!/display:\s*none|visibility:\s*hidden/.test(css));
   assert.match(wert(schmal, 'td[data-name]::before', 'content'), /attr\(data-name\)/);
   for (const n of ['Gesamt', 'Lösbarkeit', 'Wirkung']) assert.ok(bericht.includes(`data-name="${n}"`), n);
   assert.equal(wert(css, 'body', 'overflow-wrap'), 'anywhere');
@@ -133,6 +153,15 @@ test('Tabellenrollen bleiben, obwohl schmale Zeilen kein Tabellenlayout haben', 
 });
 
 test('Links haben einen sichtbaren Fokusrahmen', () => {
+  assert.ok(!/outline:\s*(none|0)/.test(css));
   const rahmen = wert(css, 'a:focus-visible', 'outline');
   assert.ok(kontrast(/#[0-9a-f]{6}/i.exec(rahmen)[0], wert(css, 'body', 'background')) >= 3);
+});
+
+test('Fremdtext ist in jedem Textfeld maskiert', () => {
+  const x = '"><img src=x>';
+  const boese = { id: x, titel: x, ort: x, sprache: x, quelle: x, gesamt: x, loesbarkeit: x, wirkung: x };
+  const h = toHtml([fund('github', boese)], { when: x, gesamt: x, neu: x, fehler: [x] }, { ...VERLAUF, neu: [eintrag(x, { quelle: x, titel: x })] });
+  assert.ok(!h.includes('<img'));
+  assert.ok(h.includes('&quot;&gt;&lt;img src=x&gt;'));
 });
