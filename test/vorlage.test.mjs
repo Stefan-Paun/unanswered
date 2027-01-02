@@ -38,10 +38,10 @@ test('artVon: Zuordnung Englisch und Deutsch', () => {
     schritte: ['Steps to Reproduce', '🔁 Reproduction', 'How to reproduce?', '1. Minimal reproducible example', 'Schritte zum Reproduzieren', 'Steps'],
     erwartet: ['Expected Behaviour', 'What did you expect?', 'Erwartetes Ergebnis', 'Soll-Verhalten', 'Expected vs. actual'],
     tatsaechlich: ['Actual behavior', 'Current Behavior', 'What happened?', 'What actually happened', 'Tatsächliches Ergebnis', 'Was passiert?'],
-    umgebung: ['Environment', 'Your environment', 'System Info', 'OS', 'Version', 'What version of the tool are you using?', 'Umgebung (bitte ausfüllen)', 'Browser', 'Betriebssystem'],
+    umgebung: ['Environment', 'Your environment', 'System Info', 'OS', 'Version', 'What version of the tool are you using?', 'Umgebung (bitte ausfüllen)', 'Browser', 'Browser and platform', 'Extension version', 'Betriebssystem'],
     log: ['Logs', 'Relevant log output', 'Stack trace', 'Error message', 'Fehlermeldung', 'Protokoll'],
     beschreibung: ['Describe the bug', 'Description', 'Bug description', 'Summary', 'Beschreibung', 'Problem'],
-    sonst: ['Screenshots', 'Additional context', 'Unexpected restart', 'Can you reproduce this on main?', 'Login', 'Versioning is confusing', 'Is this reproducible?', ''],
+    sonst: ['Screenshots', 'Additional context', 'Unexpected restart', 'Can you reproduce this on main?', 'Login', 'Versioning is confusing', 'Crash after updating to the new version', 'Is this reproducible?', ''],
   };
   for (const [art, titel] of Object.entries(soll)) for (const t of titel) assert.equal(artVon(t), art, t);
 });
