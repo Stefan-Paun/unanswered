@@ -27,11 +27,13 @@ beschrieben. Im Dossier steht dafür die Zeile „nicht ausgefüllt: Schritte“
 ## Abschnitte
 
 - Eine Überschrift ist eine Zeile mit `#` bis `####` und Leerzeichen oder eine Zeile, die nur aus fettem Text besteht.
-- Eine fette Zeile mit unbekanntem Titel, unter der nichts steht, gilt als betonter Satz und damit als Inhalt.
+- Steht unter einer Überschrift gar nichts und ist sie nicht bloß ein Feldname, zählt der Titel selbst als Inhalt
+  („# Crash in production environment“). Eine solche fette Zeile gilt als betonter Satz im Abschnitt davor.
+- „### Version: 2.1.0“ ist eine Angabe: Der Abschnitt ist ausgefüllt, auch wenn darunter nichts steht.
 - In Codeblöcken (Zäune, eingerückt, `<pre>`) gibt es weder Überschriften noch Kommentare. Aus ihnen wird nie etwas entfernt.
 - Ein nicht geschlossener Codeblock reicht wie bei GitHub bis zum Textende.
 - Ein nicht geschlossener Kommentar am Zeilenanfang ebenso. Steht `<!--` mitten im Satz und endet nicht im selben
-  Absatz, bleibt es Text.
+  Absatz, bleibt es Text. Auch Liste, Überschrift, Zitat und Codeblock beenden den Absatz.
 - Ein Unterabschnitt ohne eigene Art bekommt die Art des Abschnitts darüber („Environment“ → „Setup at work“).
 
 ## Zuordnung
@@ -69,6 +71,7 @@ Ist ein Unterabschnitt derselben Art ausgefüllt, gilt auch der Abschnitt darüb
   Die Gewichte sind dieselben.
 - **Aufwand:** „Reproduktion beschrieben“ gilt bei ausgefüllten Schritten, ausgefüllter Erwartung oder ausgefülltem
   Ergebnis, oder wenn es im Fließtext steht. Überschriften allein reichen nicht.
+  Die Länge der Frage zählt beim Aufwand weiterhin am ganzen Text, samt Vorlage.
 - **Dossier:** zuerst Schritte, Erwartet / tatsächlich und Umgebung, danach der übrige Text. Zusammen höchstens 3000 Zeichen.
 
 Scans, die vor dieser Änderung gespeichert wurden, haben kein Feld `vorlage`. Ihre Zahlen bleiben, bis der nächste Scan
@@ -76,5 +79,7 @@ sie neu berechnet.
 
 ## Grenzen
 
-Titel in anderen Sprachen gelten als `sonst`; ihre leeren Felder werden trotzdem erkannt. Eigene Standardsätze eines
+Titel in anderen Sprachen gelten als `sonst`. Ihre Felder gelten nur als leer, wenn ein Platzhalter oder Kommentar
+darunter steht; dasselbe gilt für selbst erfundene Zwischentitel. Unveränderte Beispiele ohne Doppelpunkt mit mehreren
+Wörtern davor („Node version [e.g. 18]“) gelten als ausgefüllt. Eigene Standardsätze eines
 Projekts außerhalb von Kommentaren („Please describe …“) gelten als Inhalt.
