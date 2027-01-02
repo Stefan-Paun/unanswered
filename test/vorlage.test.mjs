@@ -46,7 +46,7 @@ test('artVon: Zuordnung Englisch und Deutsch', () => {
   for (const [art, titel] of Object.entries(soll)) for (const t of titel) assert.equal(artVon(t), art, t);
 });
 
-test('linear: 200 000 Zeichen ungünstiger Text unter einer Sekunde', () => {
+test('linear: 200 000 Zeichen ungünstiger Text unter einer Sekunde', (t) => {
   const n = 200_000;
   const voll = (s) => s.repeat(Math.ceil(n / s.length)).slice(0, n);
   const texte = {
@@ -56,10 +56,14 @@ test('linear: 200 000 Zeichen ungünstiger Text unter einer Sekunde', () => {
     zitate: `${voll('> ')}x`, listen: voll('- '), spitz: voll('<'), details: voll('<details '), ziffern: voll('1. '), haken: voll('- [ ] a\n'), pre: voll('<pre>\n'),
     bekannt: voll('**Steps**\n'), leereZeileDazwischen: `a <!--${voll('\n \t')}x-->`, tief: voll('## a\n### b\n'), version: `## ${voll('what version ')}`,
   };
-  for (const [name, t] of Object.entries(texte)) {
+  const zeiten = [];
+  for (const [name, text] of Object.entries(texte)) {
     const start = performance.now();
-    kerntext(t); zerlege(t);
+    kerntext(text); zerlege(text);
     const ms = performance.now() - start;
-    assert.ok(ms < 1000, `${name}: ${Math.round(ms)} ms`);
+    zeiten.push([name, Math.round(ms)]);
   }
+  zeiten.sort((a, b) => b[1] - a[1]);
+  t.diagnostic(`am langsamsten: ${zeiten.slice(0, 3).map(([n, ms]) => `${n} ${ms} ms`).join(', ')}`);
+  for (const [name, ms] of zeiten) assert.ok(ms < 1000, `${name}: ${ms} ms`);
 });
