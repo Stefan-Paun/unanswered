@@ -1,0 +1,489 @@
+[
+ {
+  "name": "Fehlervorlage ausgefüllt",
+  "text": "**Describe the bug**\nSaving a file twice loses the second change.\n\n**To Reproduce**\n1. Open a file\n2. Save it twice\n\n**Expected behavior**\nBoth changes are kept.\n\n**Desktop**\n- OS: Linux\n- Version: 3.2",
+  "abschnitte": [
+   [
+    "Describe the bug",
+    "beschreibung",
+    false
+   ],
+   [
+    "To Reproduce",
+    "schritte",
+    false
+   ],
+   [
+    "Expected behavior",
+    "erwartet",
+    false
+   ],
+   [
+    "Desktop",
+    "umgebung",
+    false
+   ]
+  ],
+  "kern": null
+ },
+ {
+  "name": "Fehlervorlage leer, nur Anweisungen in Kommentaren",
+  "text": "## Description\n<!-- Describe the TypeError or Exception you see, with as much detail as you can. -->\n\n## Steps to reproduce\n<!-- Paste the code:\n```\nexample()\n```\n-->\n1.\n2.\n3. …\n\n## Expected behavior\n\n## Environment\n- OS:\n- Version:\n",
+  "abschnitte": [
+   [
+    "Description",
+    "beschreibung",
+    true
+   ],
+   [
+    "Steps to reproduce",
+    "schritte",
+    true
+   ],
+   [
+    "Expected behavior",
+    "erwartet",
+    true
+   ],
+   [
+    "Environment",
+    "umgebung",
+    true
+   ]
+  ],
+  "kern": ""
+ },
+ {
+  "name": "dieselbe Vorlage ausgefüllt",
+  "text": "## Description\n<!-- Describe the TypeError or Exception you see, with as much detail as you can. -->\nThe list stays empty after a reload.\n\n## Steps to reproduce\n<!-- Paste the code -->\n1. Add two entries\n2. Reload the page\n\n## Expected behavior\nBoth entries are still there.\n\n## Environment\n- OS: Linux\n- Version: 1.4",
+  "abschnitte": [
+   [
+    "Description",
+    "beschreibung",
+    false
+   ],
+   [
+    "Steps to reproduce",
+    "schritte",
+    false
+   ],
+   [
+    "Expected behavior",
+    "erwartet",
+    false
+   ],
+   [
+    "Environment",
+    "umgebung",
+    false
+   ]
+  ],
+  "kern": "## Description\nThe list stays empty after a reload.\n\n## Steps to reproduce\n1. Add two entries\n2. Reload the page\n\n## Expected behavior\nBoth entries are still there.\n\n## Environment\n- OS: Linux\n- Version: 1.4"
+ },
+ {
+  "name": "Issue-Formular halb ausgefüllt",
+  "text": "### What happened?\n\nThe export button does nothing.\n\n### Steps to reproduce\n\n_No response_\n\n### Relevant log output\n\n```shell\n\n```\n\n### Version\n\n2.1.0",
+  "abschnitte": [
+   [
+    "What happened?",
+    "tatsaechlich",
+    false
+   ],
+   [
+    "Steps to reproduce",
+    "schritte",
+    true
+   ],
+   [
+    "Relevant log output",
+    "log",
+    true
+   ],
+   [
+    "Version",
+    "umgebung",
+    false
+   ]
+  ],
+  "kern": "### What happened?\n\nThe export button does nothing.\n\n### Version\n\n2.1.0"
+ },
+ {
+  "name": "Issue-Formular ganz leer",
+  "text": "### What happened?\n\n_No response_\n\n### What did you expect to happen?\n\n_No response_\n\n### Relevant log output\n\n```shell\n```\n\n### Anything else?\n\n_No response_",
+  "abschnitte": [
+   [
+    "What happened?",
+    "tatsaechlich",
+    true
+   ],
+   [
+    "What did you expect to happen?",
+    "erwartet",
+    true
+   ],
+   [
+    "Relevant log output",
+    "log",
+    true
+   ],
+   [
+    "Anything else?",
+    "sonst",
+    true
+   ]
+  ],
+  "kern": ""
+ },
+ {
+  "name": "Issue-Formular mit Log und Ankreuzliste",
+  "text": "### Code of Conduct\n\n- [x] I agree to follow the rules\n- [X] I searched the existing issues\n\n### Current behavior\n\nStart fails.\n\n### Error log\n\n```\nTypeError: a is not a function\n# not a heading\n```",
+  "abschnitte": [
+   [
+    "Code of Conduct",
+    "sonst",
+    false
+   ],
+   [
+    "Current behavior",
+    "tatsaechlich",
+    false
+   ],
+   [
+    "Error log",
+    "log",
+    false
+   ]
+  ],
+  "kern": "### Current behavior\n\nStart fails.\n\n### Error log\n\n```\nTypeError: a is not a function\n# not a heading\n```"
+ },
+ {
+  "name": "unveränderte Standardvorlage von GitHub",
+  "text": "**Describe the bug**\nA clear and concise description of what the bug is.\n\n**To Reproduce**\nSteps to reproduce the behavior:\n1. Go to '...'\n2. Click on '....'\n3. Scroll down to '....'\n4. See error\n\n**Expected behavior**\nA clear and concise description of what you expected to happen.\n\n**Screenshots**\nIf applicable, add screenshots to help explain your problem.\n\n**Desktop (please complete the following information):**\n - OS: [e.g. iOS]\n - Browser [e.g. chrome, safari]\n - Version [e.g. 22]\n\n**Additional context**\nAdd any other context about the problem here.",
+  "abschnitte": [
+   [
+    "Describe the bug",
+    "beschreibung",
+    true
+   ],
+   [
+    "To Reproduce",
+    "schritte",
+    true
+   ],
+   [
+    "Expected behavior",
+    "erwartet",
+    true
+   ],
+   [
+    "Screenshots",
+    "sonst",
+    true
+   ],
+   [
+    "Desktop (please complete the following information):",
+    "umgebung",
+    true
+   ],
+   [
+    "Additional context",
+    "sonst",
+    true
+   ]
+  ],
+  "kern": ""
+ },
+ {
+  "name": "deutsche Vorlage halb ausgefüllt",
+  "text": "## Fehlerbeschreibung\nDie Suche findet Umlaute nicht.\n\n## Schritte zum Nachstellen\n1. Nach „Übung“ suchen\n\n## Erwartetes Verhalten\n<!-- Was sollte passieren? -->\n\n## Tatsächliches Verhalten\nKeine Treffer.\n\n## Umgebung\nN/A",
+  "abschnitte": [
+   [
+    "Fehlerbeschreibung",
+    "beschreibung",
+    false
+   ],
+   [
+    "Schritte zum Nachstellen",
+    "schritte",
+    false
+   ],
+   [
+    "Erwartetes Verhalten",
+    "erwartet",
+    true
+   ],
+   [
+    "Tatsächliches Verhalten",
+    "tatsaechlich",
+    false
+   ],
+   [
+    "Umgebung",
+    "umgebung",
+    true
+   ]
+  ],
+  "kern": "## Fehlerbeschreibung\nDie Suche findet Umlaute nicht.\n\n## Schritte zum Nachstellen\n1. Nach „Übung“ suchen\n\n## Tatsächliches Verhalten\nKeine Treffer."
+ },
+ {
+  "name": "deutsche Vorlage leer",
+  "text": "### Beschreibung\n\n### Schritte zur Reproduktion\n1.\n2.\n\n### Erwartung\n…\n\n### Fehlermeldung\n```\n```\n\n### Betriebssystem\n-\n",
+  "abschnitte": [
+   [
+    "Beschreibung",
+    "beschreibung",
+    true
+   ],
+   [
+    "Schritte zur Reproduktion",
+    "schritte",
+    true
+   ],
+   [
+    "Erwartung",
+    "erwartet",
+    true
+   ],
+   [
+    "Fehlermeldung",
+    "log",
+    true
+   ],
+   [
+    "Betriebssystem",
+    "umgebung",
+    true
+   ]
+  ],
+  "kern": ""
+ },
+ {
+  "name": "ohne Vorlage, Fließtext",
+  "text": "When I call parse twice, the second call returns the first result.\n\nSteps to reproduce: call parse(\"a\"), then parse(\"b\").",
+  "abschnitte": [
+   [
+    "",
+    "sonst",
+    false
+   ]
+  ],
+  "kern": null
+ },
+ {
+  "name": "ohne Vorlage, kurz",
+  "text": "It crashes.",
+  "abschnitte": [
+   [
+    "",
+    "sonst",
+    false
+   ]
+  ],
+  "kern": null
+ },
+ {
+  "name": "ohne Vorlage, leerer Text",
+  "text": "",
+  "abschnitte": [],
+  "kern": null
+ },
+ {
+  "name": "ohne Vorlage, nur Aufgabenliste",
+  "text": "- [ ] write the parser\n- [x] write the tests",
+  "abschnitte": [
+   [
+    "",
+    "sonst",
+    false
+   ]
+  ],
+  "kern": null
+ },
+ {
+  "name": "eigene Überschriften mit Inhalt",
+  "text": "# Cache never expires\n\nThe entry stays forever.\n\n## Why it matters\nMemory grows.",
+  "abschnitte": [
+   [
+    "Cache never expires",
+    "sonst",
+    false
+   ],
+   [
+    "Why it matters",
+    "sonst",
+    false
+   ]
+  ],
+  "kern": null
+ },
+ {
+  "name": "Überschriften und Kommentar im Codeblock",
+  "text": "The renderer drops this input:\n\n```md\n## Steps to reproduce\n<!-- keep me -->\n\n## Expected behavior\n```\n\nNothing is shown.",
+  "abschnitte": [
+   [
+    "",
+    "sonst",
+    false
+   ]
+  ],
+  "kern": null
+ },
+ {
+  "name": "Überschriften im Tilden-Block mit Backticks",
+  "text": "## Problem\n~~~md\n```\n# title\n```\n<!-- keep -->\n~~~\n## Logs\nN/A",
+  "abschnitte": [
+   [
+    "Problem",
+    "beschreibung",
+    false
+   ],
+   [
+    "Logs",
+    "log",
+    true
+   ]
+  ],
+  "kern": "## Problem\n~~~md\n```\n# title\n```\n<!-- keep -->\n~~~"
+ },
+ {
+  "name": "nicht geschlossener Codeblock",
+  "text": "## Steps to reproduce\n```js\nrun()\n<!-- part of the code -->\n## Expected behavior\n",
+  "abschnitte": [
+   [
+    "Steps to reproduce",
+    "schritte",
+    false
+   ]
+  ],
+  "kern": null
+ },
+ {
+  "name": "nicht geschlossener Kommentar am Zeilenanfang",
+  "text": "## Problem\nThe menu flickers.\n\n## Steps to reproduce\n<!-- Describe the steps\n\n## Expected behavior\nDescribe it",
+  "abschnitte": [
+   [
+    "Problem",
+    "beschreibung",
+    false
+   ],
+   [
+    "Steps to reproduce",
+    "schritte",
+    true
+   ]
+  ],
+  "kern": "## Problem\nThe menu flickers."
+ },
+ {
+  "name": "Kommentarzeichen mitten im Satz ohne Ende",
+  "text": "The parser fails on <!-- when nothing follows.\n\n## Version\n4.1",
+  "abschnitte": [
+   [
+    "",
+    "sonst",
+    false
+   ],
+   [
+    "Version",
+    "umgebung",
+    false
+   ]
+  ],
+  "kern": null
+ },
+ {
+  "name": "Kommentar in Inline-Code",
+  "text": "Writing `<!-- x -->` in a cell breaks the table.",
+  "abschnitte": [
+   [
+    "",
+    "sonst",
+    false
+   ]
+  ],
+  "kern": null
+ },
+ {
+  "name": "Umgebung mit Unterabschnitten",
+  "text": "## Environment\n\n### Runtime\nNode 22\n\n### Package manager\n_No response_\n\n## Steps to reproduce\n\n**Expected behavior**\nNo warning.",
+  "abschnitte": [
+   [
+    "Environment",
+    "umgebung",
+    false
+   ],
+   [
+    "Runtime",
+    "umgebung",
+    false
+   ],
+   [
+    "Package manager",
+    "umgebung",
+    true
+   ],
+   [
+    "Steps to reproduce",
+    "schritte",
+    true
+   ],
+   [
+    "Expected behavior",
+    "erwartet",
+    false
+   ]
+  ],
+  "kern": "## Environment\n\n### Runtime\nNode 22\n\n**Expected behavior**\nNo warning."
+ },
+ {
+  "name": "fetter Satz ist Inhalt, keine leere Überschrift",
+  "text": "### Steps to reproduce\n**Just start the app twice**\n\n### Expected behavior\n_No response_",
+  "abschnitte": [
+   [
+    "Steps to reproduce",
+    "schritte",
+    false
+   ],
+   [
+    "Expected behavior",
+    "erwartet",
+    true
+   ]
+  ],
+  "kern": "### Steps to reproduce\n**Just start the app twice**"
+ },
+ {
+  "name": "eingeklapptes leeres Log",
+  "text": "### Summary\nUpload stops at 99 %.\n\n### Logs\n<details>\n<summary>Click to expand</summary>\n\n```\n\n```\n</details>",
+  "abschnitte": [
+   [
+    "Summary",
+    "beschreibung",
+    false
+   ],
+   [
+    "Logs",
+    "log",
+    true
+   ]
+  ],
+  "kern": "### Summary\nUpload stops at 99 %."
+ },
+ {
+  "name": "eingerückter Code mit Kommentar",
+  "text": "### Actual result\n\n    <!-- header -->\n    # comment in code\n\n### Expected result\nNo header.",
+  "abschnitte": [
+   [
+    "Actual result",
+    "tatsaechlich",
+    false
+   ],
+   [
+    "Expected result",
+    "erwartet",
+    false
+   ]
+  ],
+  "kern": null
+ }
+]
